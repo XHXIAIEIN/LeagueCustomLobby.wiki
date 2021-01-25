@@ -92,17 +92,24 @@ await connection.request('post', '/lol-lobby/v1/lobby/custom/bots', data=bot)
 
 
 ## 监听事件
+`event_types` 有3种监听模式，分别是
+- CREATE
+- UPDATE
+- DELETE
+
+分别是监听事件创建、事件状态更新、以及事件关闭的动作。  
+以监听 `/lol-lobby/v2/lobby` 简单举例：  
+CREATE 创建房间时触发
+UPDATE 房间状态发生改变时触发，例如添加队友，换位，更改模式，开始游戏，更改邀请权限等..
+DELETE 房间被关闭时触发
 
 ### 创建房间
-
 创建房间时，会触发这个事件
-
 ```python
 @connector.ws.register('/lol-lobby/v2/lobby', event_types=('CREATE',))
 async def icon_changed(connection, event):
     print(f'The summoner {event.data["localMember"]["summonerName"]} created a lobby.')
 ```
-
 
 
 
