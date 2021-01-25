@@ -91,3 +91,18 @@ await connection.request('post', '/lol-lobby/v1/lobby/custom/bots', data=bot)
 ---
 
 
+## 监听事件
+
+### 创建房间
+
+创建房间时，会触发这个事件
+
+```python
+@connector.ws.register('/lol-lobby/v2/lobby', event_types=('CREATE',))
+async def icon_changed(connection, event):
+    print(f'The summoner {event.data["localMember"]["summonerName"]} created a lobby.')
+```
+
+
+
+
