@@ -1,17 +1,28 @@
 # lol-lobby
 
 
-## 是否允许添加电脑玩家
+## 常规操作
+
+### 切换队伍
+换队有什么好解释的。如果你在左边队伍，就会切换到右边。如果你在右边队伍，就会切换到左边。
+```
+await connection.request('POST', '/lol-lobby/v1/lobby/custom/switch-teams')
+```
+
+
+## bot 电脑玩家
+
+### 是否允许添加电脑玩家
 ```
 /lol-lobby/v2/lobby/custom/bots-enabled
 ```
 
-## 可添加的电脑玩家列表
+### 可添加的电脑玩家列表
 ```python
 /lol-lobby/v2/lobby/custom/available-bots
 ```
 
-返回结果
+**返回结果**
 ```
 [
   {"active":true,"botDifficulties":["EASY"],"id":1,"name":"黑暗之女"},
@@ -63,17 +74,20 @@
 ]
 ```
 
-## 添加电脑玩家
+### 添加电脑玩家
 ```python
 bot = { "championId": 25, "botDifficulty": "EASY", "teamId": "200" }
 await connection.request('post', '/lol-lobby/v1/lobby/custom/bots', data=bot)
 ```
 
-参数解释：
+**参数解释**
 |               | -                                    |
 |---------------| ------------------------------------ |
 | championId    | 英雄ID，参考上方列表                   |
 | botDifficulty | 电脑难度。国服只有EASY                 |
 | teamId        | 队伍编号。左边蓝队 100， 右边红队 200   | 
+
+
+---
 
 
