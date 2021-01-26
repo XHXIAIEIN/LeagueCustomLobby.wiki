@@ -81,8 +81,8 @@ await connection.request('post', '/lol-lobby/v1/lobby/custom/bots', data=bot)
 ```
 
 **参数解释**
-|               | -                                    |
-|---------------| ------------------------------------ |
+
+|:--------------| :----------------------------------- |
 | championId    | 英雄ID，参考上方列表                   |
 | botDifficulty | 电脑难度。国服只有EASY                 |
 | teamId        | 队伍编号。左边蓝队 100， 右边红队 200   | 
