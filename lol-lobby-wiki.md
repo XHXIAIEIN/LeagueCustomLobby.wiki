@@ -4,7 +4,9 @@
 ## 常规操作
 
 ### 切换队伍
+
 换队有什么好解释的。如果你在左边队伍，就会切换到右边。如果你在右边队伍，就会切换到左边。
+
 ```
 await connection.request('POST', '/lol-lobby/v1/lobby/custom/switch-teams')
 ```
@@ -13,11 +15,13 @@ await connection.request('POST', '/lol-lobby/v1/lobby/custom/switch-teams')
 ## bot 电脑玩家
 
 ### 是否允许添加电脑玩家
+
 ```
 /lol-lobby/v2/lobby/custom/bots-enabled
 ```
 
 ### 可添加的电脑玩家列表
+
 ```python
 /lol-lobby/v2/lobby/custom/available-bots
 ```
@@ -75,6 +79,7 @@ await connection.request('POST', '/lol-lobby/v1/lobby/custom/switch-teams')
 ```
 
 ### 添加电脑玩家
+
 ```python
 bot = { "championId": 25, "botDifficulty": "EASY", "teamId": "200" }
 await connection.request('post', '/lol-lobby/v1/lobby/custom/bots', data=bot)
@@ -82,6 +87,7 @@ await connection.request('post', '/lol-lobby/v1/lobby/custom/bots', data=bot)
 
 **参数解释**
 
+| 参数          | 描述                                  |
 |:--------------| :----------------------------------- |
 | championId    | 英雄ID，参考上方列表                   |
 | botDifficulty | 电脑难度。国服只有EASY                 |
@@ -92,19 +98,24 @@ await connection.request('post', '/lol-lobby/v1/lobby/custom/bots', data=bot)
 
 
 ## 监听事件
-`event_types` 有3种监听模式，分别是
+
+`event_types` 有3种监听模式，分别是监听事件创建、事件状态更新、以及事件关闭的动作。
+
 - CREATE
 - UPDATE
 - DELETE
 
-分别是监听事件创建、事件状态更新、以及事件关闭的动作。  
 以监听 `/lol-lobby/v2/lobby` 简单举例：  
-CREATE 创建房间时触发
-UPDATE 房间状态发生改变时触发，例如添加队友，换位，更改模式，开始游戏，更改邀请权限等..
-DELETE 房间被关闭时触发
+
+- CREATE 创建房间时触发
+- UPDATE 房间状态发生改变时触发，例如添加队友，换位，更改模式，开始游戏，更改邀请权限等..   
+- DELETE 房间被关闭时触发
+
 
 ### 创建房间
+
 创建房间时，会触发这个事件
+
 ```python
 @connector.ws.register('/lol-lobby/v2/lobby', event_types=('CREATE',))
 async def icon_changed(connection, event):
