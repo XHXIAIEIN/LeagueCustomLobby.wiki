@@ -86,18 +86,26 @@ https://127.0.0.1:2999/liveclientdata/playerscores?summonerName={summonerName}
 
 ## 游戏事件
 
-有关游戏中的事件，例如游戏开始、派出小兵、玩家补兵、击杀、野怪生成.... 详细列表可以[开发者文档](https://static.developer.riotgames.com/docs/lol/liveclientdata_events.json)中查看
+有关游戏中的事件，例如游戏开始、派出小兵、玩家补兵、击杀、野怪生成.... 详细列表可以[开发者文档](https://static.developer.riotgames.com/docs/lol/liveclientdata_events.json)中查看。  
+
+请求参数中的 `eventID` 是事件发生的顺序，而不是类型。指定 `eventID` 可以读取该事件后面的事件。
+
 ```
-https://127.0.0.1:2999/liveclientdata/eventdata?eventID={eventID}
+https://127.0.0.1:2999/liveclientdata/eventdata?eventID=0
 ```
 
-| eventID       |               |
-| ------------- | :-------------|
-| creepScore    |  补兵数        |
-| kills         |  击杀数        |
-| deaths        |  死亡数        |
-| assists       |  助攻数        |
-| wardScore     |  视野得分       |
+| eventID         |                 |
+| --------------- | :---------------|
+| GameStart       |  游戏开始        |
+| MinionsSpawning |  小兵生成        |
+| ChampionKill    |  玩家击杀。KillerName:击杀者，VictimName：被杀者， Assisters: 助攻者 |
+| FirstBlood      |  获得一血                       |
+| Multikill       |  连续击杀。 KillStreak:击杀次数  |
+| Ace             |  团灭                           |
+| DragonKill      |  击杀小龙                       |
+| TurretKilled    |  摧毁防御塔                     |
+| InhibKilled     |  销毁小兵营                     |
+| GameEnd         |  游戏结束（基地被摧毁）          |
 
 ## 地图模式
 
