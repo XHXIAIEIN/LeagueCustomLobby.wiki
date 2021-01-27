@@ -103,8 +103,8 @@
 ### 添加电脑玩家
 
 ```python
-data = { "championId": 25, "botDifficulty": "MEDIUM", "teamId": "200" }
-/lol-lobby/v1/lobby/custom/bots
+bots = {"championId": 25, "botDifficulty": "MEDIUM", "teamId": "200"}
+await connection.request('POST', '/lol-lobby/v1/lobby/custom/bots', data=bots)
 ```
 
 **参数解释**
