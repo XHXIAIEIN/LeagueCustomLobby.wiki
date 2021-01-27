@@ -4,15 +4,68 @@
 
 
 ## 获取当前房间数据
+包括地图模式，双方队伍成员信息。主要用来获取 `summonerId` 
+```
+await connection.request('GET', '/lol-lobby/v2/lobby')
+```
+
+## 切换队伍
+如果你在左边队伍，就会加入到右边。如果你在右边队伍，就会加入左边。
 
 ```
-/lol-lobby/v2/lobby
+await connection.request('POST', '/lol-lobby/v1/lobby/custom/switch-teams')
 ```
+
+## 邀请玩家
+邀请 `summonerId` 玩家。
+```
+await connection.request('POST', '​/lol-lobby/v2/lobby/members/{summonerId}/grant-invite')
+```
+
+## 取消邀请
+取消邀请 `summonerId` 玩家。
+```
+await connection.request('POST', '/lol-lobby/v2/lobby/members/{summonerId}/revoke-invite')
+```
+
+## 踢出玩家
+将指定的 `summonerId` 玩家踢出房间。
+```
+await connection.request('POST', '​/lol-lobby​/v2​/lobby​/members​/{summonerId}​/kick')
+```
+
+## 给予权限
+给予指定 `summonerId` 的成员，赋予房间权限。
+```
+await connection.request('POST', '/lol-lobby/v2/lobby/members/{summonerId}/promote')
+```
+
+### 进入英雄选择阶段
+仅自定义对局
+```python
+await connection.request('POST', '/lol-lobby/v1/lobby/custom/start-champ-select')
+```
+
+### 开始寻找对局
+仅匹配模式（包括征召模式）。
+```python
+await connection.request('POST', '/lol-lobby/v2/lobby/matchmaking/search')
+```
+
+### 取消寻找对局
+```python
+await connection.request('DELETE', '/lol-lobby/v2/lobby/matchmaking/search')
+```
+
+
+
+---
+
 
 ### 是否允许添加电脑玩家
 
 ```
-/lol-lobby/v2/lobby/custom/bots-enabled
+await connection.request('GET', '/lol-lobby/v2/lobby/custom/bots-enabled')
 ```
 
 ### 可添加的电脑玩家列表
@@ -102,39 +155,8 @@ await connection.request('POST', '/lol-lobby/v1/lobby/custom/bots', data=bots)
 
 ---
 
-## 切换队伍
-
-如果你在左边队伍，就会加入到右边。如果你在右边队伍，就会加入左边。
-
-```
-await connection.request('POST', '/lol-lobby/v1/lobby/custom/switch-teams')
-```
 
 
-### 进入英雄选择阶段
-仅自定义对局
-```python
-await connection.request('POST', '/lol-lobby/v1/lobby/custom/start-champ-select')
-```
-
-
-### 开始寻找对局
-匹配模式，需要房间内的成员都准备就绪。若是征召模式，需要所有人都选择好位置。
-
-```python
-await connection.request('POST', '/lol-lobby/v2/lobby/matchmaking/search')
-```
-
-| httpStatus  |  message           |                               | 
-| :---------- | :----------------  | :---------------------------- | 
-| 204         | OK                 |                               |
-| 400         | BAD_METADATA       |                               |
-
-
-### 取消寻找对局
-```python
-await connection.request('DELETE', '/lol-lobby/v2/lobby/matchmaking/search')
-```
 
 
 ### 选位
@@ -168,6 +190,7 @@ await connection.request('GET', '/lol-lobby/v2/lobby/matchmaking/search-state')
 | Found                  |  找到对局         |
 
 ---
+
 
 
 ## 监听事件
