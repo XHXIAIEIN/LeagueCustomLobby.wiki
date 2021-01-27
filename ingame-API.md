@@ -102,11 +102,20 @@ https://127.0.0.1:2999/liveclientdata/eventdata?eventID=0
 | FirstBlood      |  获得一血                       |
 | Multikill       |  连续击杀。 KillStreak:击杀次数  |
 | Ace             |  团灭                           |
-| DragonKill      |  击杀小龙                       |
+| DragonKill      |  击杀小龙。 DragonType: "Water/Fire/Air/Earth/Elder" , Stolen：抢到的  |
+| HeraldKill      |  击杀峡谷先锋                    |
+| BaronKill       |  击杀纳什男爵                    |
 | TurretKilled    |  摧毁防御塔                     |
-| FirstBrick      |  第一座防御塔                   |
+| FirstBrick      |  第一座防御塔。                 |
 | InhibKilled     |  销毁小兵营                     |
 | GameEnd         |  游戏结束（基地被摧毁）          |
+
+关于防御塔事件：
+- 上路防御塔: Turret_T2_L_03_A / Turret_T2_L_02_A / Turret_T2_L_01_A 
+- 中路防御塔: Turret_T2_C_05_A / Turret_T2_C_04_A / Turret_T2_C_03_A 
+- 下路防御塔: Turret_T2_R_03_A / Turret_T2_R_02_A / Turret_T2_C_01_A 
+- 高地防御塔: Turret_T2_C_01_A / Turret_T2_C_02_A
+- 兵营。        Barracks_T2_L1 / Barracks_T2_R1 / Barracks_T2_C1
 
 ## 地图模式
 
