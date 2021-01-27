@@ -120,15 +120,20 @@ await connection.request('POST', '/lol-lobby/v1/lobby/custom/start-champ-select'
 
 ### 开始寻找对局
 匹配模式，需要房间内的成员都准备就绪。若是征召模式，需要所有人都选择好位置。
-开始寻找对局会返回 204 状态码，否则返回 `400 BAD_METADATA`。
 
 ```python
-await connection.request('POST', '/lol-lobby/v1/lobby/custom/start-champ-select')
+await connection.request('POST', '/lol-lobby/v2/lobby/matchmaking/search')
 ```
+
+| httpStatus  |  message           |                               | 
+| :---------- | :----------------  | :---------------------------- | 
+| 204         | OK                 |                               |
+| 400         | BAD_METADATA       |                               |
+
 
 ### 取消寻找对局
 ```python
-await connection.request('DELETE', '/lol-lobby/v1/lobby/custom/start-champ-select')
+await connection.request('DELETE', '/lol-lobby/v2/lobby/matchmaking/search')
 ```
 
 
