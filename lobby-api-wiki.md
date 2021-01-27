@@ -9,8 +9,6 @@
 /lol-lobby/v2/lobby
 ```
 
-## bot 电脑玩家
-
 ### 是否允许添加电脑玩家
 
 ```
@@ -24,6 +22,7 @@ await connection.request('GET', '/lol-lobby/v2/lobby/custom/available-bots')
 ```
 
 #### championId 
+
 | championId    | EN		        | CN                     | 
 | :------------ | :-------------------- | :--------------------  | 
 | 1  	        | Annie			|  黑暗之女		 | 
@@ -73,13 +72,14 @@ await connection.request('GET', '/lol-lobby/v2/lobby/custom/available-bots')
 | 143	        | Zyra			|  荆棘之兴		 | 
 | 236	        | Lucian		|  圣枪游侠	         | 		
 
+
 #### botDifficulty
 
 | botDifficulty   |            |
 | :-------------- | :--------- |
 | NONE            |            |
-| INTRO           |            |
-| TUTORIAL        |  入门      |
+| TUTORIAL        |            |
+| INTRO           |  入门      |
 | EASY            |  新手      |
 | MEDIUM          |  一般      |
 | HARD            |            |
@@ -93,14 +93,14 @@ bots = {"championId": 25, "botDifficulty": "MEDIUM", "teamId": "200"}
 await connection.request('POST', '/lol-lobby/v1/lobby/custom/bots', data=bots)
 ```
 
-**参数解释**
-
 | 参数          | 描述                                  |
 |:--------------| :----------------------------------- |
 | championId    | 英雄ID，参考上方列表                   |
 | botDifficulty | 电脑难度。国服只有EASY                 |
 | teamId        | 队伍编号。左边蓝队 100， 右边红队 200   | 
 
+
+---
 
 ## 切换队伍
 
