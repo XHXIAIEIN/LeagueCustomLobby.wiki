@@ -117,9 +117,9 @@ https://127.0.0.1:2999/liveclientdata/eventdata?eventID=0
 
 |              | 上路防御塔         | 中路防御塔         | 下路防御塔          | 兵营水晶          | 高地防御塔         |
 | ------------ | ----------------- | ----------------- | ------------------ | ----------------- | ----------------- |
-|  3塔         | Turret_T2_L_03_A  | Turret_T2_C_05_A  | Turret_T2_R_03_A   | Barracks_T2_L1    | Turret_T2_C_01_A  |
+|  3塔         | Turret_T2_L_03_A  | Turret_T2_C_05_A  | Turret_T2_R_03_A   | Barracks_T2_L1    |                   |
 |  2塔         | Turret_T2_L_02_A  | Turret_T2_C_04_A  | Turret_T2_R_02_A   | Barracks_T2_R1    | Turret_T2_C_02_A  | 
-|  1塔（高地）  | Turret_T2_L_01_A  | Turret_T2_C_03_A  | Turret_T2_C_01_A   | Barracks_T2_C1    |                   |
+|  1塔（高地）  | Turret_T2_L_01_A  | Turret_T2_C_03_A  | Turret_T2_C_01_A   | Barracks_T2_C1    | Turret_T2_C_01_A  |
 
 
 
