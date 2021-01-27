@@ -18,29 +18,62 @@ https://127.0.0.1:2999/swagger/v3/openapi.json
 ```
 
 
-# 游戏数据
-
+# 全部游戏数据
 获取对局中，所有玩家的英雄数据。等级、属性、技能、装备、符文、事件、地图数据等...
-
 ```
 https://localhost:2999/liveclientdata/allgamedata
 ```
 
+# 队伍数据
+- 蓝方队伍：100
+- 红方队伍：200
+```
+https://127.0.0.1:2999/liveclientdata/playerlist?teamID=200
+```
+
+# 当前玩家数据
+```
+https://127.0.0.1:2999/liveclientdata/activeplayer
+```
+
+# 获取指定玩家数据
+根据 summonerName ，也就是召唤师名称。
+
+```
+https://127.0.0.1:2999/liveclientdata/playermainrunes?summonerName={summonerName}
+```
+
+# 获取指定玩家召唤师技能
+根据 summonerName ，也就是召唤师名称。
+
+```
+https://127.0.0.1:2999/liveclientdata/playersummonerspells?summonerName={summonerName}
+```
+
+# 获取指定玩家得分
+根据 summonerName ，也就是召唤师名称。
+
+```
+https://127.0.0.1:2999/liveclientdata/playerscores?summonerName={summonerName}
+```
+
+| playerscores  |               |
+| ------------- | :-------------|
+| creepScore    |  补兵数        |
+| kills         |  击杀数        |
+| deaths        |  死亡数        |
+| assists       |  助攻数        |
+| wardScore     |  视野得分       |
+
+
+
 
 # 地图模式
 
-得到当前的地图模式，
-
+得到当前的地图模式
 ```
 https://127.0.0.1:2999/liveclientdata/gamestats
 ```
-| 返回参数     | 
-| :---------- |
-| gameMode    | 
-| gameTime    | 
-| mapName     |
-| mapNumber   |  
-| mapTerrain  |
-```
+
 
 
