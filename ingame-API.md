@@ -111,11 +111,16 @@ https://127.0.0.1:2999/liveclientdata/eventdata?eventID=0
 | GameEnd         |  游戏结束（基地被摧毁）          |
 
 关于防御塔事件：
-- 上路防御塔: Turret_T2_L_03_A / Turret_T2_L_02_A / Turret_T2_L_01_A 
-- 中路防御塔: Turret_T2_C_05_A / Turret_T2_C_04_A / Turret_T2_C_03_A 
-- 下路防御塔: Turret_T2_R_03_A / Turret_T2_R_02_A / Turret_T2_C_01_A 
-- 高地防御塔: Turret_T2_C_01_A / Turret_T2_C_02_A
-- 兵营。        Barracks_T2_L1 / Barracks_T2_R1 / Barracks_T2_C1
+- 使用 ``L``, ``C``, ``R`` 表示 上路，中路，下路
+- 使用 `T1`, ``T2`` 表示蓝队和红队
+
+|              | 上路防御塔         | 中路防御塔         | 下路防御塔          | 兵营              | 高地防御塔         |
+| ------------ | ----------------- | ----------------- | ------------------ | ----------------- | ----------------- |
+|  3塔         | Turret_T2_L_03_A  | Turret_T2_C_05_A  | Turret_T2_R_03_A   | Barracks_T2_L1    | Turret_T2_C_01_A  |
+|  2塔         | Turret_T2_L_02_A  | Turret_T2_C_04_A  | Turret_T2_R_02_A   | Barracks_T2_R1    | Turret_T2_C_02_A  | 
+|  1塔（高地）  | Turret_T2_L_01_A  | Turret_T2_C_03_A  | Turret_T2_C_01_A   | Barracks_T2_C1    |                   |
+
+
 
 ## 地图模式
 
