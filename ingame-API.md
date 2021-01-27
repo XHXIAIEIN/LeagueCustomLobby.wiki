@@ -17,7 +17,7 @@ OpenAPI v3
 https://127.0.0.1:2999/swagger/v3/openapi.json
 ```
 
-## 全部游戏数据
+## 完整游戏数据
 获取对局中，所有玩家的英雄数据。等级、属性、技能、装备、符文、事件、地图数据等...
 ```
 https://localhost:2999/liveclientdata/allgamedata
@@ -33,7 +33,7 @@ https://127.0.0.1:2999/liveclientdata/playerlist?teamID={teamID}
 ```
   
   
-# 当前客户端玩家数据
+# 当前客户端玩家完整数据
 ```
 https://127.0.0.1:2999/liveclientdata/activeplayer
 ```
