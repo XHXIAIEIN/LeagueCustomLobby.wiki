@@ -83,6 +83,8 @@ https://127.0.0.1:2999/liveclientdata/playerscores?summonerName={summonerName}
 | wardScore     |  视野得分       |
 
 
+---
+
 ## 游戏事件
 
 有关游戏中的事件，例如游戏开始、派出小兵、玩家补兵、击杀、野怪生成.... 详细列表可以[开发者文档](https://static.developer.riotgames.com/docs/lol/liveclientdata_events.json)中查看。  
