@@ -1,18 +1,17 @@
 # ingame API
 
-顾名思义，就是只能在游戏对局运行时，才可以访问的API。如果游戏未运行的时候访问，会提示服务器拒绝连接请求。
-
+顾名思义，就是只能在游戏对局运行时才可以访问的API。如果游戏未运行会提示服务器拒绝连接请求。
 
 ## Swagger
 
 你可以使用 [Swagger](https://inspector.swagger.io/builder) 并导入 API 列表，得到所有客户端的访问接口，这样会非常方便调试。
 
-Swagger v2 
+_Swagger v2 _
 ```
 https://127.0.0.1:2999/swagger/v2/swagger.json
 ```
 
-OpenAPI v3
+_OpenAPI v3_
 ```
 https://127.0.0.1:2999/swagger/v3/openapi.json
 ```
