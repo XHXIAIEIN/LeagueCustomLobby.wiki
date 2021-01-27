@@ -33,19 +33,19 @@ https://127.0.0.1:2999/liveclientdata/playerlist?teamID={teamID}
 ```
   
   
-# 当前客户端玩家完整数据
+## 当前客户端玩家完整数据
 ```
 https://127.0.0.1:2999/liveclientdata/activeplayer
 ```
 
 
-# 当前客户端玩家技能数据
+## 当前客户端玩家技能数据
 ```
 https://127.0.0.1:2999/liveclientdata/activeplayerabilities
 ```
   
 
-# 指定玩家装备数据
+## 指定玩家装备数据
 根据 summonerName ，也就是召唤师名称。
 
 ```
@@ -53,7 +53,7 @@ https://127.0.0.1:2999/liveclientdata/playeritems?summonerName={summonerName}
 ```
   
   
-# 指定玩家符文数据
+## 指定玩家符文数据
 根据 summonerName ，也就是召唤师名称。
 
 ```
@@ -61,14 +61,14 @@ https://127.0.0.1:2999/liveclientdata/playermainrunes?summonerName={summonerName
 ```
   
   
-# 指定玩家召唤师技能
+## 指定玩家召唤师技能
 根据 summonerName ，也就是召唤师名称。
 
 ```
 https://127.0.0.1:2999/liveclientdata/playersummonerspells?summonerName={summonerName}
 ```
 
-# 获取指定玩家得分
+## 获取指定玩家得分
 根据 summonerName ，也就是召唤师名称。
 
 ```
@@ -84,7 +84,7 @@ https://127.0.0.1:2999/liveclientdata/playerscores?summonerName={summonerName}
 | wardScore     |  视野得分       |
 
 
-# 游戏事件
+## 游戏事件
 
 有关游戏中的事件，例如游戏开始、派出小兵、玩家补兵、击杀、野怪生成.... 详细列表可以[开发者文档](https://static.developer.riotgames.com/docs/lol/liveclientdata_events.json)中查看
 ```
@@ -99,12 +99,16 @@ https://127.0.0.1:2999/liveclientdata/eventdata?eventID={eventID}
 | assists       |  助攻数        |
 | wardScore     |  视野得分       |
 
-# 地图模式
+## 地图模式
 
 得到当前的地图模式
 ```
 https://127.0.0.1:2999/liveclientdata/gamestats
 ```
 
+## 是否允许观战
 
+```
+https://127.0.0.1:2999/esportsObserverReady
+```
 
