@@ -126,6 +126,24 @@ await connection.request('POST', '/lol-lobby/v1/lobby/custom/start-champ-select'
 await connection.request('POST', '/lol-lobby/v1/lobby/custom/start-champ-select')
 ```
 
+### 选位
+
+```python
+position = {"firstPreference": "BOTTOM", "secondPreference": "MIDDLE"}
+await connection.request('PUT', '/lol-lobby/v2/lobby/members/localMember/position-preferences', data=position)
+```
+
+| position preferences   |           |
+| :--------------------  | :-------- |
+| UNSELECTED             |  未选择   |
+| FILL                   |  补位     |
+| UTILITY                |  辅助     |
+| TOP                    |  上路     |
+| JUNGLE                 |  打野     |
+| MIDDLE                 |  中路     |
+| BOTTOM                 |  下路     |
+
+
 
 ---
 
