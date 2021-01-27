@@ -9,6 +9,12 @@
 await connection.request('GET', '/lol-lobby/v2/lobby')
 ```
 
+## 获取地图数据
+包括地图模式，双方队伍成员信息。主要用来获取 `queueId`   `maxPartySize` 
+```
+await connection.request('GET', '/lol-lobby/v1/parties/gamemode')
+```
+
 ## 切换队伍
 如果你在左边队伍，就会加入到右边。如果你在右边队伍，就会加入左边。
 
