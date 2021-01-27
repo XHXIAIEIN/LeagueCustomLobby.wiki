@@ -30,19 +30,38 @@ https://localhost:2999/liveclientdata/allgamedata
 ```
 https://127.0.0.1:2999/liveclientdata/playerlist?teamID=200
 ```
-
-# 当前玩家数据
+  
+  
+# 当前客户端玩家数据
 ```
 https://127.0.0.1:2999/liveclientdata/activeplayer
 ```
+   
+  
+# 指定玩家装备数据
+根据 summonerName ，也就是召唤师名称。
 
-# 获取指定玩家数据
+```
+https://127.0.0.1:2999/liveclientdata/playeritems?summonerName={summonerName}
+```
+  
+  
+# 指定玩家符文数据
 根据 summonerName ，也就是召唤师名称。
 
 ```
 https://127.0.0.1:2999/liveclientdata/playermainrunes?summonerName={summonerName}
 ```
+  
+  
+# 获取指定玩家召唤师技能
+根据 summonerName ，也就是召唤师名称。
 
+```
+https://127.0.0.1:2999/liveclientdata/playersummonerspells?summonerName={summonerName}
+```
+
+  
 # 获取指定玩家召唤师技能
 根据 summonerName ，也就是召唤师名称。
 
@@ -64,7 +83,6 @@ https://127.0.0.1:2999/liveclientdata/playerscores?summonerName={summonerName}
 | deaths        |  死亡数        |
 | assists       |  助攻数        |
 | wardScore     |  视野得分       |
-
 
 
 
