@@ -93,23 +93,23 @@ https://127.0.0.1:2999/liveclientdata/playerscores?summonerName={summonerName}
 https://127.0.0.1:2999/liveclientdata/eventdata?eventID=0
 ```
 
-| eventID         |                 |
-| --------------- | :---------------|
-| GameStart       |  游戏开始        |
-| MinionsSpawning |  小兵生成        |
-| ChampionKill    |  玩家击杀。KillerName:击杀者，VictimName：被杀者， Assisters: 助攻者 |
-| FirstBlood      |  获得一血                       |
-| Multikill       |  连续击杀。 KillStreak:击杀次数  |
-| Ace             |  团灭                           |
-| DragonKill      |  击杀小龙。 DragonType: "Water/Fire/Air/Earth/Elder" , Stolen：抢到的  |
-| HeraldKill      |  击杀峡谷先锋                    |
-| BaronKill       |  击杀纳什男爵                    |
-| TurretKilled    |  摧毁防御塔                     |
-| FirstBrick      |  第一座防御塔。                 |
-| InhibKilled     |  销毁兵营水晶                     |
+| eventID                 |                 |
+| ----------------------- | :---------------|
+| GameStart               |  游戏开始        |
+| MinionsSpawning         |  小兵生成        |
+| ChampionKill            |  玩家击杀。 **KillerName**: 击杀者, **VictimName**：被杀者, **Assisters**: 助攻者   |
+| FirstBlood              |  获得一血                       |
+| Multikill               |  连续击杀。 **KillStreak**:击杀次数  |
+| Ace                     |  团灭                           |
+| DragonKill              |  击杀小龙。 **DragonType**: "Water/Fire/Air/Earth/Elder", **Stolen**：抢到的  |
+| HeraldKill              |  击杀峡谷先锋                     |
+| BaronKill               |  击杀纳什男爵                     |
+| TurretKilled            |  摧毁防御塔                       |
+| FirstBrick              |  第一座防御塔。                   |
+| InhibKilled             |  销毁兵营水晶             |
 | InhibRespawningSoon     |  兵营水晶即将重生         |
-| InhibRespawned          |  兵营水晶重生         |
-| GameEnd                 |  游戏结束（基地被摧毁）          |
+| InhibRespawned          |  兵营水晶重生             |
+| GameEnd                 |  游戏结束（基地被摧毁）    |
 
 关于防御塔事件：
 - 使用 ``L``, ``C``, ``R`` 表示 上路，中路，下路
