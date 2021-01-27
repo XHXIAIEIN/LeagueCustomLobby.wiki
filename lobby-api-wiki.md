@@ -118,7 +118,7 @@ await connection.request('POST', '/lol-lobby/v1/lobby/custom/start-champ-select'
 ```
 
 
-### 寻找对局
+### 开始寻找对局
 匹配模式，需要房间内的成员都准备就绪。若是征召模式，需要所有人都选择好位置。
 开始寻找对局会返回 204 状态码，否则返回 `400 BAD_METADATA`。
 
@@ -143,6 +143,17 @@ await connection.request('PUT', '/lol-lobby/v2/lobby/members/localMember/positio
 | MIDDLE                 |  中路     |
 | BOTTOM                 |  下路     |
 
+
+### 对局匹配状态
+
+```python
+await connection.request('GET', '/lol-lobby/v2/lobby/matchmaking/search-state')
+```
+
+| search state           |                  |
+| :--------------------  | :--------------  |
+| Invalid                |  未开始          |
+| Searching              |  正在寻找对局     |
 
 
 ---
