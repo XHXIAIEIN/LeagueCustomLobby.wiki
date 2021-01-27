@@ -126,6 +126,12 @@ await connection.request('POST', '/lol-lobby/v1/lobby/custom/start-champ-select'
 await connection.request('POST', '/lol-lobby/v1/lobby/custom/start-champ-select')
 ```
 
+### 取消寻找对局
+```python
+await connection.request('DELETE', '/lol-lobby/v1/lobby/custom/start-champ-select')
+```
+
+
 ### 选位
 
 ```python
@@ -152,9 +158,9 @@ await connection.request('GET', '/lol-lobby/v2/lobby/matchmaking/search-state')
 
 | search state           |                  |
 | :--------------------  | :--------------  |
-| Invalid                |  未开始          |
+| Invalid                |  未开始           |
 | Searching              |  正在寻找对局     |
-
+| Found                  |  找到对局         |
 
 ---
 
