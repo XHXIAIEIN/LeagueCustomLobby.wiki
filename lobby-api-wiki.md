@@ -112,6 +112,7 @@ await connection.request('POST', '/lol-lobby/v1/lobby/custom/switch-teams')
 
 
 ### 进入英雄选择阶段
+仅自定义对局
 
 ```python
 await connection.request('POST', '/lol-lobby/v1/lobby/custom/start-champ-select')
