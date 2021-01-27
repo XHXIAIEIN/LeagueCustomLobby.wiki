@@ -112,15 +112,16 @@ https://127.0.0.1:2999/liveclientdata/eventdata?eventID=0
 | GameEnd                 |  游戏结束（基地被摧毁）    |
 
 关于防御塔事件：
-- 使用 ``L``, ``C``, ``R`` 表示 上路，中路，下路
 - 使用 `T1`, ``T2`` 表示蓝队和红队
-- 中路因为还有基地防御塔，因此编号排到了 05 
+- 使用 ``L``, ``C``, ``R`` 表示 上路，中路，下路
+- 使用 `03`, ``02``, ``01`` 表示3塔，2塔，1塔（高地）
+- 因为中路存在基地防御塔，因此中路的编号排到了 05 
 
 |              | 上路防御塔         | 中路防御塔         | 下路防御塔          | 兵营水晶          | 基地防御塔         |
 | ------------ | ----------------- | ----------------- | ------------------ | ----------------- | ----------------- |
 |  3塔         | Turret_T2_L_03_A  | Turret_T2_C_05_A  | Turret_T2_R_03_A   | Barracks_T2_L1    |                   |
 |  2塔         | Turret_T2_L_02_A  | Turret_T2_C_04_A  | Turret_T2_R_02_A   | Barracks_T2_R1    | Turret_T2_C_02_A  | 
-|  1塔（高地）  | Turret_T2_L_01_A  | Turret_T2_C_03_A  | Turret_T2_C_01_A   | Barracks_T2_C1    | Turret_T2_C_01_A  |
+|  1塔         | Turret_T2_L_01_A  | Turret_T2_C_03_A  | Turret_T2_C_01_A   | Barracks_T2_C1    | Turret_T2_C_01_A  |
 
 
 
