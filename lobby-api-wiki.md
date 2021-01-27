@@ -9,18 +9,6 @@
 /lol-lobby/v2/lobby
 ```
 
-
-----
-# POST 
-
-## 切换队伍
-
-如果你在左边队伍，就会加入到右边。如果你在右边队伍，就会加入左边。
-
-```
-/lol-lobby/v1/lobby/custom/switch-teams
-```
-
 ## bot 电脑玩家
 
 ### 是否允许添加电脑玩家
@@ -32,7 +20,7 @@
 ### 可添加的电脑玩家列表
 
 ```python
-/lol-lobby/v2/lobby/custom/available-bots
+await connection.request('GET', '/lol-lobby/v2/lobby/custom/available-bots')
 ```
 
 #### championId 
@@ -99,7 +87,6 @@
 
 ```
 
-
 ### 添加电脑玩家
 
 ```python
@@ -116,13 +103,20 @@ await connection.request('POST', '/lol-lobby/v1/lobby/custom/bots', data=bots)
 | teamId        | 队伍编号。左边蓝队 100， 右边红队 200   | 
 
 
-### 进入英雄选择阶段
+## 切换队伍
 
-```python
-/lol-lobby/v1/lobby/custom/start-champ-select
+如果你在左边队伍，就会加入到右边。如果你在右边队伍，就会加入左边。
+
+```
+await connection.request('POST', '/lol-lobby/v1/lobby/custom/switch-teams')
 ```
 
 
+### 进入英雄选择阶段
+
+```python
+await connection.request('POST', '/lol-lobby/v1/lobby/custom/start-champ-select')
+```
 
 ---
 
