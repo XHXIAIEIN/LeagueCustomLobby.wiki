@@ -1,9 +1,9 @@
 # ingame API
 
-顾名思义，就是只能在游戏对局运行时，才可以访问的API：
+顾名思义，就是只能在游戏对局运行时，才可以访问的API。如果游戏未运行的时候访问，会提示服务器拒绝连接请求。
 
 
-# Swagger
+## Swagger
 
 你可以使用 [Swagger](https://inspector.swagger.io/builder) 并导入 API 列表，得到所有客户端的访问接口，这样会非常方便调试。
 
@@ -17,18 +17,19 @@ OpenAPI v3
 https://127.0.0.1:2999/swagger/v3/openapi.json
 ```
 
-
-# 全部游戏数据
+## 全部游戏数据
 获取对局中，所有玩家的英雄数据。等级、属性、技能、装备、符文、事件、地图数据等...
 ```
 https://localhost:2999/liveclientdata/allgamedata
 ```
-
-# 队伍数据
+  
+  
+## 队伍玩家数据
 - 蓝方队伍：100
 - 红方队伍：200
+
 ```
-https://127.0.0.1:2999/liveclientdata/playerlist?teamID=200
+https://127.0.0.1:2999/liveclientdata/playerlist?teamID={teamID}
 ```
   
   
@@ -36,8 +37,14 @@ https://127.0.0.1:2999/liveclientdata/playerlist?teamID=200
 ```
 https://127.0.0.1:2999/liveclientdata/activeplayer
 ```
-   
+
+
+# 当前客户端玩家技能数据
+```
+https://127.0.0.1:2999/liveclientdata/activeplayerabilities
+```
   
+
 # 指定玩家装备数据
 根据 summonerName ，也就是召唤师名称。
 
@@ -54,15 +61,7 @@ https://127.0.0.1:2999/liveclientdata/playermainrunes?summonerName={summonerName
 ```
   
   
-# 获取指定玩家召唤师技能
-根据 summonerName ，也就是召唤师名称。
-
-```
-https://127.0.0.1:2999/liveclientdata/playersummonerspells?summonerName={summonerName}
-```
-
-  
-# 获取指定玩家召唤师技能
+# 指定玩家召唤师技能
 根据 summonerName ，也就是召唤师名称。
 
 ```
@@ -85,6 +84,20 @@ https://127.0.0.1:2999/liveclientdata/playerscores?summonerName={summonerName}
 | wardScore     |  视野得分       |
 
 
+# 游戏事件
+
+有关游戏中的事件，例如游戏开始、派出小兵、玩家补兵、击杀、野怪生成.... 详细列表可以[开发者文档](https://static.developer.riotgames.com/docs/lol/liveclientdata_events.json)中查看
+```
+https://127.0.0.1:2999/liveclientdata/eventdata?eventID={eventID}
+```
+
+| eventID       |               |
+| ------------- | :-------------|
+| creepScore    |  补兵数        |
+| kills         |  击杀数        |
+| deaths        |  死亡数        |
+| assists       |  助攻数        |
+| wardScore     |  视野得分       |
 
 # 地图模式
 
