@@ -104,6 +104,7 @@ https://127.0.0.1:2999/liveclientdata/eventdata?eventID=0
 | Ace             |  团灭                           |
 | DragonKill      |  击杀小龙                       |
 | TurretKilled    |  摧毁防御塔                     |
+| FirstBrick      |  第一座防御塔                   |
 | InhibKilled     |  销毁小兵营                     |
 | GameEnd         |  游戏结束（基地被摧毁）          |
 
