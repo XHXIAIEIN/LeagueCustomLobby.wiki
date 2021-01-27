@@ -85,7 +85,6 @@ await connection.request('GET', '/lol-lobby/v2/lobby/custom/available-bots')
 | HARD            |            |
 | UBER            |            |
 
-```
 
 ### 添加电脑玩家
 
