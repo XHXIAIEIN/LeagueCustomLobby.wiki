@@ -107,8 +107,10 @@ https://127.0.0.1:2999/liveclientdata/eventdata?eventID=0
 | BaronKill       |  击杀纳什男爵                    |
 | TurretKilled    |  摧毁防御塔                     |
 | FirstBrick      |  第一座防御塔。                 |
-| InhibKilled     |  销毁小兵营                     |
-| GameEnd         |  游戏结束（基地被摧毁）          |
+| InhibKilled     |  销毁兵营水晶                     |
+| InhibRespawningSoon     |  兵营水晶即将重生         |
+| InhibRespawned          |  兵营水晶重生         |
+| GameEnd                 |  游戏结束（基地被摧毁）          |
 
 关于防御塔事件：
 - 使用 ``L``, ``C``, ``R`` 表示 上路，中路，下路
