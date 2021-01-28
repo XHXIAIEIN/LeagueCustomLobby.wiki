@@ -2,12 +2,19 @@
 
 在英雄选择页面中调用的API
 
+## 可选英雄列表
+返回的是一个装满 `championId` 的数组，没有进行分类。
+```
+await connection.request('GET', '/lol-champ-select/v1/pickable-champion-ids')
+```
+
 
 ## 当前选择的英雄
 注意，这里是已经确认选择的英雄。返回的是 `championId`
 ```
 await connection.request('GET', '/lol-champ-select/v1/current-champion')
 ```
+
 
 ## 英雄数据
 
@@ -52,11 +59,6 @@ await connection.request('GET', '/lol-champ-select/v1/grid-champions/{championId
 ```
 
 
-## 可选英雄列表
-返回的是一个数组，没有进行分类
-```
-await connection.request('GET', '/lol-champ-select/v1/pickable-champion-ids')
-```
 
 
 
