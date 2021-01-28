@@ -10,3 +10,37 @@
 await connection.request('GET', '/lol-champ-select/v1/grid-champions/{championId}')
 ```
 
+返回结果
+```
+{
+    "disabled": false,
+    "freeToPlay": false,
+    "freeToPlayForQueue": false,
+    "freeToPlayReward": false,
+    "id": 16,
+    "masteryChestGranted": false,
+    "masteryLevel": 1,
+    "masteryPoints": 1000,
+    "name": "众星之子",
+    "owned": true,
+    "positionsFavorited": [
+        "support"
+    ],
+    "rented": false,
+    "roles": [
+        "support",
+        "mage"
+    ],
+    "selectionStatus": {
+        "banIntented": false,
+        "banIntentedByMe": false,
+        "isBanned": false,
+        "pickIntented": false,
+        "pickIntentedByMe": false,
+        "pickIntentedPosition": "",
+        "pickedByOtherOrBanned": false,
+        "selectedByMe": false
+    },
+    "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/16.png"
+}
+```
