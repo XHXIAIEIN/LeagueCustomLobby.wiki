@@ -44,3 +44,12 @@ await connection.request('GET', '/lol-champ-select/v1/grid-champions/{championId
     "squarePortraitPath": "/lol-game-data/assets/v1/champion-icons/16.png"
 }
 ```
+
+
+## 可选英雄列表
+返回的是一个数组，没有进行分类
+```
+await connection.request('GET', '/lol-champ-select/v1/pickable-champion-ids')
+```
+
+
