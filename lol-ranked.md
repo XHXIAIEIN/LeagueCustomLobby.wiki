@@ -2,18 +2,22 @@
 
 排位数据
 
-#### seasons
+#### 当前赛段
 
-| seasons               |                | 
-| :-------------------- | :------------- |
+```
+await connection.request('GET', '/lol-ranked/v1/splits-config')
+```
+
+| seasons               |                  | 
+| :-------------------- | :--------------- |
 | currentSeasonId       |   当前赛季        | 
-| currentSeasonEnd      |   当前赛季       | 
-| nextSeasonStart       |   云顶之奕      | 
+| currentSplitId        |   当前赛段        | 
+| rewardInfoByRewardId  |   赛段奖励        | 
 
 
 ### 当前角色所有排位数据
 
-包括单双排，灵活排，云顶之奕....
+包括单双排，灵活排，云顶之弈....
 ```
 await connection.request('GET', '/lol-ranked/v1/current-ranked-stats')
 ```
@@ -24,7 +28,7 @@ await connection.request('GET', '/lol-ranked/v1/current-ranked-stats')
 | :-------------------- | :------------- |
 | RANKED_SOLO_5x5       |   单双排        | 
 | RANKED_FLEX_SR        |   灵活排        | 
-| RANKED_TFT            |   云顶之奕      | 
+| RANKED_TFT            |   云顶之弈      | 
 
 
 #### RANKED
