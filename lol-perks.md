@@ -256,6 +256,30 @@ lol-perks/v1/inventory
 | 8410 | 行近速率   | /lol-game-data/assets/v1/perk-images/Styles/Resolve/ApproachVelocity/ApproachVelocity.png |
 | 8352 | 时间扭曲补药 | /lol-game-data/assets/v1/perk-images/Styles/Inspiration/TimeWarpTonic/TimeWarpTonic.png   |
 
-
 ---
+
+## 进攻
+
+| id   | name        | iconPath                                                                    |
+| ---- | ----------- | --------------------------------------------------------------------------- |
+| 5008 | Adaptive    | /lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png |
+| 5005 | AttackSpeed | /lol-game-data/assets/v1/perk-images/StatMods/StatModsAttackSpeedIcon.png   |
+| 5007 | CDRScaling  | /lol-game-data/assets/v1/perk-images/StatMods/StatModsCDRScalingIcon.png    |
+
+## 灵活
+
+| id   | name      | iconPath                                                               |
+| ---- | --------- | ---------------------------------------------------------------------- |
+| 5008 | Adaptive  | /lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png |
+| 5002 | Armor     | /lol-game-data/assets/v1/perk-images/StatMods/StatModsArmorIcon.png    |
+| 5003 | MagicRes  | /lol-game-data/assets/v1/perk-images/StatMods/StatModsMagicResIcon.png |
+
+
+## 防御
+
+| id   | name          | iconPath                                                                    |
+| ---- | ------------- | --------------------------------------------------------------------------- |
+| 5001 | HealthScaling | /lol-game-data/assets/v1/perk-images/StatMods/StatModsHealthScalingIcon.png |
+| 5002 | Armor         | /lol-game-data/assets/v1/perk-images/StatMods/StatModsArmorIcon.png         |
+| 5003 | MagicRes      | /lol-game-data/assets/v1/perk-images/StatMods/StatModsMagicResIcon.png      |
 
