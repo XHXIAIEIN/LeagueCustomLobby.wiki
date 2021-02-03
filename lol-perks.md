@@ -270,8 +270,9 @@ lol-perks/v1/inventory
 
 <br><br>
 
+## 属性
 
-## 进攻
+### 进攻
 
 |  id     |     name       |                                   iconPath                                     |
 | :------ | :------------- | :----------------------------------------------------------------------------- |
@@ -279,7 +280,7 @@ lol-perks/v1/inventory
 | 5005    | AttackSpeed    | /lol-game-data/assets/v1/perk-images/StatMods/StatModsAttackSpeedIcon.png      |
 | 5007    | CDRScaling     | /lol-game-data/assets/v1/perk-images/StatMods/StatModsCDRScalingIcon.png       |
 
-## 灵活
+### 灵活
 
 |  id     |   name      |                                   iconPath                                     |
 | :------ | :---------- | :----------------------------------------------------------------------------- |
@@ -289,7 +290,7 @@ lol-perks/v1/inventory
 |         |             |                                                                                |
 
 
-## 防御
+### 防御
 
 |  id     |      name        |                                   iconPath                                     |
 | :------ | :--------------- | :----------------------------------------------------------------------------- |
