@@ -107,6 +107,7 @@ https://127.0.0.1:2999/liveclientdata/eventdata?eventID=0
 | MinionsSpawning         |  小兵生成        |
 | ChampionKill            |  玩家击杀。 补充：**KillerName**: 击杀者 、 **VictimName**：被杀者 、 **Assisters**: 助攻者   |
 | FirstBlood              |  获得一血                       |
+| FirstBrick              |  获得一塔                       |
 | Multikill               |  连续击杀。 补充：**KillStreak**:击杀次数  |
 | Ace                     |  团灭                           |
 | DragonKill              |  击杀小龙。 补充：**DragonType**: "Water/Fire/Air/Earth/Elder" 、 **Stolen**：抢到的  |
