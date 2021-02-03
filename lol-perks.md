@@ -287,7 +287,6 @@ lol-perks/v1/inventory
 | 5008    | Adaptive    | /lol-game-data/assets/v1/perk-images/StatMods/StatModsAdaptiveForceIcon.png    |
 | 5002    | Armor       | /lol-game-data/assets/v1/perk-images/StatMods/StatModsArmorIcon.png            |
 | 5003    | MagicRes    | /lol-game-data/assets/v1/perk-images/StatMods/StatModsMagicResIcon.png         |
-|         |             |                                                                                |
 
 
 ### 防御
