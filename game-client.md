@@ -95,15 +95,19 @@ https://127.0.0.1:2999/liveclientdata/playerscores?summonerName={summonerName}
 https://127.0.0.1:2999/liveclientdata/eventdata?eventID=0
 ```
 
-| eventID                 |                 |
+| EventTime               |                 |
+| ----------------------- | :---------------|
+| EventTime               |  事件发生时间    |
+
+| EventName               |                 |
 | ----------------------- | :---------------|
 | GameStart               |  游戏开始        |
 | MinionsSpawning         |  小兵生成        |
-| ChampionKill            |  玩家击杀。 **KillerName**: 击杀者, **VictimName**：被杀者, **Assisters**: 助攻者   |
+| ChampionKill            |  玩家击杀。 补充：**KillerName**: 击杀者 | **VictimName**：被杀者 | **Assisters**: 助攻者   |
 | FirstBlood              |  获得一血                       |
-| Multikill               |  连续击杀。 **KillStreak**:击杀次数  |
+| Multikill               |  连续击杀。 补充：**KillStreak**:击杀次数  |
 | Ace                     |  团灭                           |
-| DragonKill              |  击杀小龙。 **DragonType**: "Water/Fire/Air/Earth/Elder", **Stolen**：抢到的  |
+| DragonKill              |  击杀小龙。 补充：**DragonType**: "Water/Fire/Air/Earth/Elder" | **Stolen**：抢到的  |
 | HeraldKill              |  击杀峡谷先锋                     |
 | BaronKill               |  击杀纳什男爵                     |
 | TurretKilled            |  摧毁防御塔                       |
