@@ -105,19 +105,18 @@ https://127.0.0.1:2999/liveclientdata/eventdata?eventID=0
 | :---------------------- | :---------------|
 | GameStart               |  游戏开始        |
 | MinionsSpawning         |  小兵生成        |
-| ChampionKill            |  玩家击杀。 补充：**KillerName**: 击杀者 、 **VictimName**：被杀者 、 **Assisters**: 助攻者   |
+| ChampionKill            |  玩家击杀：**KillerName**: 击杀者 、 **VictimName**：被杀者 、 **Assisters**: 助攻者   |
 | FirstBlood              |  获得一血                       |
 | FirstBrick              |  获得一塔                       |
-| Multikill               |  连续击杀。 补充：**KillStreak**:击杀次数  |
+| Multikill               |  连续击杀：**KillStreak**:击杀次数  |
 | Ace                     |  团灭                           |
-| DragonKill              |  击杀小龙。 补充：**DragonType**: "Water/Fire/Air/Earth/Elder" 、 **Stolen**：抢到的  |
-| HeraldKill              |  击杀峡谷先锋                     |
-| BaronKill               |  击杀纳什男爵                     |
-| TurretKilled            |  摧毁防御塔                       |
-| FirstBrick              |  第一座防御塔。                   |
+| DragonKill              |  击杀元素巨龙：**DragonType**: "Water/Fire/Air/Earth/Elder" 、 **Stolen**：抢到的  |
+| HeraldKill              |  击杀峡谷先锋            |
+| BaronKill               |  击杀纳什男爵             |
+| TurretKilled            |  摧毁防御塔               |
 | InhibKilled             |  销毁兵营水晶             |
 | InhibRespawningSoon     |  兵营水晶即将重生         |
-| InhibRespawned          |  兵营水晶重生             |
+| InhibRespawned          |  兵营水晶已经重生         |
 | GameEnd                 |  游戏结束（基地被摧毁）    |
 
 关于防御塔事件：
