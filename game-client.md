@@ -75,7 +75,7 @@ https://127.0.0.1:2999/liveclientdata/playerscores?summonerName={summonerName}
 ```
 
 | playerscores  |               |
-| ------------- | :-------------|
+| :------------ | :-------------|
 | creepScore    |  补兵数        |
 | kills         |  击杀数        |
 | deaths        |  死亡数        |
@@ -96,11 +96,11 @@ https://127.0.0.1:2999/liveclientdata/eventdata?eventID=0
 ```
 
 | EventTime               |                 |
-| ----------------------- | :---------------|
+| :---------------------- | :---------------|
 | EventTime               |  事件发生时间    |
 
 | EventName               |                 |
-| ----------------------- | :---------------|
+| :---------------------- | :---------------|
 | GameStart               |  游戏开始        |
 | MinionsSpawning         |  小兵生成        |
 | ChampionKill            |  玩家击杀。 补充：**KillerName**: 击杀者 | **VictimName**：被杀者 | **Assisters**: 助攻者   |
