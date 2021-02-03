@@ -4,7 +4,7 @@
 
 ## Swagger
 
-你可以使用 [Swagger](https://inspector.swagger.io/builder) 并导入 API 列表，得到所有客户端的访问接口，这样会非常方便调试。
+你可以使用 [Swagger](https://inspector.swagger.io/builder) 并导入 API 列表，得到所有客户端的通信接口，这样会非常方便调试。
 
 _Swagger v2 _
 ```
