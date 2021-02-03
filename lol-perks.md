@@ -188,12 +188,74 @@ lol-perks/v1/inventory
 
 ### 坚决：基石
 
-
+| id   | name | iconPath                                                                                    |
+| ---- | ---- | ------------------------------------------------------------------------------------------- |
+| 8437 | 不灭之握 | /lol-game-data/assets/v1/perk-images/Styles/Resolve/GraspOfTheUndying/GraspOfTheUndying.png |
+| 8439 | 余震   | /lol-game-data/assets/v1/perk-images/Styles/Resolve/VeteranAftershock/VeteranAftershock.png |
+| 8465 | 守护者  | /lol-game-data/assets/v1/perk-images/Styles/Resolve/Guardian/Guardian.png                   |
 
 ### 坚决：蛮力（符文1）
 
+| id   | name | iconPath                                                                        |
+| ---- | ---- | ------------------------------------------------------------------------------- |
+| 8446 | 爆破   | /lol-game-data/assets/v1/perk-images/Styles/Resolve/Demolish/Demolish.png       |
+| 8463 | 生命源泉 | /lol-game-data/assets/v1/perk-images/Styles/Resolve/FontOfLife/FontOfLife.png   |
+| 8401 | 护盾猛击 | /lol-game-data/assets/v1/perk-images/Styles/Resolve/MirrorShell/MirrorShell.png |
+
 ### 坚决：抵抗（符文2）
+
+| id   | name | iconPath                                                                          |
+| ---- | ---- | --------------------------------------------------------------------------------- |
+| 8429 | 调节   | /lol-game-data/assets/v1/perk-images/Styles/Resolve/Conditioning/Conditioning.png |
+| 8444 | 复苏之风 | /lol-game-data/assets/v1/perk-images/Styles/Resolve/SecondWind/SecondWind.png     |
+| 8473 | 骸骨镀层 | /lol-game-data/assets/v1/perk-images/Styles/Resolve/BonePlating/BonePlating.png   |
+
 
 ### 坚决：生机（符文3）
 
+| id   | name | iconPath                                                                        |
+| ---- | ---- | ------------------------------------------------------------------------------- |
+| 8453 | 复苏   | /lol-game-data/assets/v1/perk-images/Styles/Resolve/Revitalize/Revitalize.png   |
+| 8451 | 过度生长 | /lol-game-data/assets/v1/perk-images/Styles/Resolve/Overgrowth/Overgrowth.png   |
+| 8242 | 坚定   | /lol-game-data/assets/v1/perk-images/Styles/Sorcery/Unflinching/Unflinching.png |
+
+
+---
+
+## 启迪
+
+### 启迪：基石
+
+| id   | name   | iconPath                                                                                        |
+| ---- | ------ | ----------------------------------------------------------------------------------------------- |
+| 8351 | 冰川增幅   | /lol-game-data/assets/v1/perk-images/Styles/Inspiration/GlacialAugment/GlacialAugment.png       |
+| 8358 | 原型：全能石 | /lol-game-data/assets/v1/perk-images/Styles/Inspiration/MasterKey/MasterKey.png                 |
+| 8360 | 启封的秘籍  | /lol-game-data/assets/v1/perk-images/Styles/Inspiration/UnsealedSpellbook/UnsealedSpellbook.png |
+
+### 启迪：巧具（符文1）
+
+| id   | name      | iconPath                                                                                              |
+| ---- | --------- | ----------------------------------------------------------------------------------------------------- |
+| 8306 | 海克斯科技闪现罗网 | /lol-game-data/assets/v1/perk-images/Styles/Inspiration/HextechFlashtraption/HextechFlashtraption.png |
+| 8304 | 神奇之鞋      | /lol-game-data/assets/v1/perk-images/Styles/Inspiration/MagicalFootwear/MagicalFootwear.png           |
+| 8313 | 完美时机      | /lol-game-data/assets/v1/perk-images/Styles/Inspiration/PerfectTiming/PerfectTiming.png               |
+
+### 启迪：未来（符文2）
+
+| id   | name  | iconPath                                                                                              |
+| ---- | ----- | ----------------------------------------------------------------------------------------------------- |
+| 8321 | 未来市场  | /lol-game-data/assets/v1/perk-images/Styles/Inspiration/FuturesMarket/FuturesMarket.png               |
+| 8316 | 小兵去质器 | /lol-game-data/assets/v1/perk-images/Styles/Inspiration/MinionDematerializer/MinionDematerializer.png |
+| 8345 | 饼干配送  | /lol-game-data/assets/v1/perk-images/Styles/Inspiration/BiscuitDelivery/BiscuitDelivery.png           |
+
+### 启迪：超然（符文3）
+
+| id   | name   | iconPath                                                                                  |
+| ---- | ------ | ----------------------------------------------------------------------------------------- |
+| 8347 | 星界洞悉   | /lol-game-data/assets/v1/perk-images/Styles/Inspiration/CosmicInsight/CosmicInsight.png   |
+| 8410 | 行近速率   | /lol-game-data/assets/v1/perk-images/Styles/Resolve/ApproachVelocity/ApproachVelocity.png |
+| 8352 | 时间扭曲补药 | /lol-game-data/assets/v1/perk-images/Styles/Inspiration/TimeWarpTonic/TimeWarpTonic.png   |
+
+
+---
 
