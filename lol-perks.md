@@ -63,7 +63,7 @@ lol-perks/v1/inventory
 ## [符文数据](http://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/zh_cn/v1/perks.json)
 
 ```
-/lol-game-data/assets/v1/perks.json
+/lol-perks/v1/styles
 ```
 
 ## 精密
