@@ -39,7 +39,5 @@
 - id  信息的ID，作为其他API的参数。
 - lastMessage['body'] 消息主体，就是具体发了什么内容。
 - lastMessage['fromSummonerId'] 是哪位召唤师发送的消息，这里获得的是 `SummonerId` ，而不是召唤师名称。
-- lastMessage['timestamp'] 发送时间。这个时间戳是已经被格式化的毫秒级时间戳。可以用 `new Date()` 将 `strtime` 转换成 `Unix timestamp`
-
-
+- lastMessage['timestamp'] 发送时间。这个是已经被格式化的时间戳。可以用 `new Date()` 将 `strtime` 转换成 `Unix timestamp`
 
