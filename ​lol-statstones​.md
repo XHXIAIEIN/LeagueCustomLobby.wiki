@@ -1,7 +1,7 @@
 # lol-statstones​
 永恒星碑
 
-## 基础星碑个人最佳记录
+## 个人最高永恒星碑
 ```
 ​/lol-statstones​/v1​/profile-summary​/{puuid}
 ```
