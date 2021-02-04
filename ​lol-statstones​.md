@@ -35,6 +35,7 @@
 
 
 ## 指定英雄星碑数据
+具有详细记录的数据，包括基础系列，第一系列，记录时间等
 ```
 /lol-statstones/v1/featured-champion-statstones/{championItemId}
 ```
