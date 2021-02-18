@@ -61,11 +61,11 @@ await connection.request('GET', '/lol-champ-select/v1/grid-champions/{championId
 
 
 ## 战斗福利
-在一些特殊模式，例如无限乱斗、无限火力、极限闪击地图，会在选择阶段解锁一个名为'boost' 的福利功能。可以花费少量点券为整个队伍解锁一款皮肤在本场游戏免费使用。该功能的按钮仅在PBE服中可见，而正式服（包括国服）中，这个按钮是隐藏的，但可以通过API来调用该接口。更神奇的是，截至目前，即使账号中没有点券，也可以白嫖。（官方隐藏福利） [扩展阅读](https://github.com/RiotGames/developer-relations/issues/423)
+在外服、PBE服的特殊模式中，例如无限乱斗、无限火力，英雄选择阶段页面有一个 'boost' 的按钮。可以花费少量点券为你的队伍在本次对局随机解锁一款皮肤免费使用。
+但是国服无法购买。曾在 2021/02/18 14:00 前，可以通过API来调用该接口，免费解锁战斗福利，白嫖皮肤。现在该问题在国服已经修复，无法继续使用了。
 ```
 await connection.request('POST', '/lol-champ-select/v1/team-boost/purchase')
 ```
-
 
 ## 战斗福利：已解锁的皮肤
 获取当前客户端所选的英雄，通过战斗福利解锁的皮肤。
