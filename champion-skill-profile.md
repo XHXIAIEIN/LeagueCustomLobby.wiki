@@ -1,6 +1,6 @@
 # 读取英雄技能
 
-```
+```python
 from urllib import request
 import json
 
@@ -26,6 +26,10 @@ result= [{
     } for spells in data['data'][champion]['spells']]
 
 print(result)
+
+# filename = f"D:\\champion_{languages}_{champion}.txt"
+# with open(filename, 'w') as f:
+#     json.dump(result, f)
 ```
 
 ### zh_CN
