@@ -3,8 +3,12 @@
 主要是读取这份文件，
 如果要更改地区，版本，直接修改参数即可。
 http://ddragon.leagueoflegends.com/cdn/11.9.1/data/en_US/champion.json
-
-
+  
+此处主要是获取英雄的基础资料，例如这个版本一共有多少嘤熊，以及他们对应的 ID, Name.  
+获取到之后，再具体读取它的游戏资料，例如技能、属性等。     
+http://ddragon.leagueoflegends.com/cdn/11.9.1/data/en_US/champion/Aatrox.json
+  
+  
 ```python
 from urllib import request
 import json
