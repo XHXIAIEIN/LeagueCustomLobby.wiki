@@ -880,7 +880,7 @@ for x in range(5):
 | MordekaiserE | Death's Grasp  | 断魂一扼  | 死之爪   | 死之爪   | 死の呪縛  |
 | MordekaiserR | Realm of Death | 轮回绝境  | 死亡領域  | 死亡领域  | 死の国   |
 
-
+  
 ### Morgana
   
 | id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
@@ -891,3 +891,79 @@ for x in range(5):
 | MorganaE | Black Shield     | 黑暗之盾  | 黑暗之盾  | 黑暗之盾  | ブラックシールド |
 | MorganaR | Soul Shackles    | 灵魂镣铐  | 靈魂枷鎖  | 灵魂枷锁  | 魂の足枷     |
 
+  
+### Nami
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Surging Tides         | 踏浪之行  | 疾速波濤  | 疾速波涛  | さざなみの後押し |
+| NamiQ   | Aqua Prison           | 碧波之牢  | 禁錮水牢  | 禁锢水牢  | 水の牢獄     |
+| NamiW   | Ebb and Flow          | 冲击之潮  | 跳躍水柱  | 跳跃水柱  | 潮の流れ     |
+| NamiE   | Tidecaller's Blessing | 唤潮之佑  | 深海恩賜  | 深海恩赐  | 潮使いの祝福   |
+| NamiR   | Tidal Wave            | 怒涛之啸  | 驚滔駭浪  | 惊滔骇浪  | 海神の舞     |
+
+
+### Nasus
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Soul Eater        | 吞噬灵魂  | 食魂者   | 食魂者   | ソウルイーター    |
+| NasusQ  | Siphoning Strike  | 汲魂痛击  | 虹吸打擊  | 虹吸打击  | サイフォンストライク |
+| NasusW  | Wither            | 枯萎    | 枯萎    | 枯萎    | ウィザー       |
+| NasusE  | Spirit Fire       | 灵魂烈焰  | 靈魂烈焰  | 灵魂烈焰  | スピリットファイア  |
+| NasusR  | Fury of the Sands | 死神降临  | 死神降臨  | 死神降临  | アヌビスの怒り    |
+
+
+### Nautilus
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive              | Staggering Blow | 排山倒海  | 沉重打擊  | 沉重打击  | 鉄の錨   |
+| NautilusAnchorDrag   | Dredge Line     | 疏通航道  | 深淵鐵錨  | 深渊铁锚  | 錨投げ   |
+| NautilusPiercingGaze | Titan's Wrath   | 泰坦之怒  | 巨人之怒  | 巨人之怒  | 大海の激憤 |
+| NautilusSplashZone   | Riptide         | 暗流涌动  | 鋼鐵怒濤  | 钢铁怒涛  | 粉砕水   |
+| NautilusGrandLine    | Depth Charge    | 深海冲击  | 潛航衝擊  | 潜航冲击  | 爆雷発射  |
+
+
+### Neeko
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Inherent Glamour | 天生幻魅  | 原生模影  | 原生模影  | 駆け巡る色彩     |
+| NeekoQ  | Blooming Burst   | 盛开花种  | 爆裂艷花  | 爆裂艳花  | 弾ける花弁      |
+| NeekoW  | Shapesplitter    | 两生花影  | 擬態分裂  | 拟态分裂  | シェイプスプリッター |
+| NeekoE  | Tangle-Barbs     | 缠结倒刺  | 螺旋刺花  | 螺旋刺花  | からまれ！      |
+| NeekoR  | Pop Blossom      | 怒放    | 萬紫千紅  | 万紫千红  | ポップブロッサム   |
+
+
+### Nidalee
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive           | Prowl                   | 寻觅        | 穿梭        | 穿梭        | 品定め        |
+| JavelinToss       | Javelin Toss / Takedown | 标枪投掷 / 推倒 | 標槍投擲 ／ 擊倒 | 标枪投掷 ／ 击倒 | 槍投げ/テイクダウン |
+| Bushwhack         | Bushwhack / Pounce      | 丛林伏击 / 猛扑 | 叢林伏擊 ／ 猛撲 | 丛林伏击 ／ 猛扑 | 虎挟み/ジャンプ   |
+| PrimalSurge       | Primal Surge / Swipe    | 野性奔腾 / 挥击 | 野性奔騰 ／ 揮擊 | 野性奔腾 ／ 挥击 | 高揚/クロウ     |
+| AspectOfTheCougar | Aspect Of The Cougar    | 美洲狮形态     | 美洲獅       | 美洲狮       | クーガーの心     |
+
+
+### Nocturne
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive                   | Umbra Blades       | 暗影之刃  | 闇影幽刃  | 闇影幽刃  | 夢幻斬    |
+| NocturneDuskbringer       | Duskbringer        | 梦魇之径  | 黃昏渠道  | 黄昏渠道  | 闇の手    |
+| NocturneShroudofDarkness  | Shroud of Darkness | 黑暗庇护  | 夜幕庇護  | 夜幕庇护  | 漆黒の帳   |
+| NocturneUnspeakableHorror | Unspeakable Horror | 无言恐惧  | 深宵斷魂  | 深宵断魂  | 底知れぬ恐怖 |
+| NocturneParanoia          | Paranoia           | 鬼影重重  | 無盡夢魘  | 无尽梦魇  | パラノイア  |
+
+
+### Nunu
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Call of the Freljord   | 弗雷尔卓德的召唤 | 弗雷爾卓德之喚 | 弗雷尔卓德之唤 | フレヨルドの呼び声  |
+| NunuQ   | Consume                | 吞噬       | 吞噬      | 吞噬      | 丸かじり       |
+| NunuW   | Biggest Snowball Ever! | 史上最大雪球！  | 巨無霸雪球！  | 巨无霸雪球！  | 超特大の雪玉！    |
+| NunuE   | Snowball Barrage       | 雪球飞射     | 雪球連擊    | 雪球连击    | 雪玉連射       |
+| NunuR   | Absolute Zero          | 绝对零度     | 絕對零度    | 绝对零度    | アブソリュート・ゼロ |
