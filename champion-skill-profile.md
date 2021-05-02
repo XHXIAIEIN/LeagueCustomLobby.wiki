@@ -1343,3 +1343,123 @@ for x in range(5):
 | SyndraE | Scatter the Weak | 弱者退散  | 虛弱潰散  | 虚弱溃散  | 闇の波導    |
 | SyndraR | Unleashed Power  | 能量倾泻  | 超能解放  | 超能解放  | 魔力の奔流   |
 
+### TahmKench
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive       | An Acquired Taste | 培养品味  | 品味獨到  | 品味独到  | 舌慣らし   |
+| TahmKenchQ    | Tongue Lash       | 巨舌鞭笞  | 毒舌    | 毒舌    | 味見     |
+| TahmKenchW    | Devour            | 大快朵颐  | 大快朵頤  | 大快朵颐  | 丸呑み    |
+| TahmKenchE    | Thick Skin        | 厚实表皮  | 血多皮厚  | 血多皮厚  | ゆるゆる皮膜 |
+| TahmKenchNewR | Abyssal Voyage    | 深渊潜航  | 遨遊深淵  | 遨游深渊  | 船旅     |
+
+
+### Taliyah
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive    | Rock Surfing    | 浮石冲   | 馭石之術  | 驭石之术  | ロックサーフィン   |
+| TaliyahQ   | Threaded Volley | 石穿    | 旋舞飛岩  | 旋舞飞岩  | スレッドボレー    |
+| TaliyahWVC | Seismic Shove   | 岩突    | 震地之擊  | 震地之击  | サイズミックシャーブ |
+| TaliyahE   | Unraveled Earth | 撒石阵   | 碎裂地表  | 碎裂地表  | アンレイベルアース  |
+| TaliyahR   | Weaver's Wall   | 墙幔    | 編織者之牆 | 编织者之墙 | ウィーバーウォール  |
+
+
+### Talon
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Blade's End      | 刀锋之末    | 終焉殘刃  | 终焉残刃  | 血塗られし慈悲  |
+| TalonQ  | Noxian Diplomacy | 诺克萨斯式外交 | 諾城王道  | 诺城王道  | ノクサスの刃   |
+| TalonW  | Rake             | 斩草除根    | 迴力匕首  | 回力匕首  | 飛燕手裏剣    |
+| TalonE  | Assassin's Path  | 刺客之道    | 刺客身法  | 刺客身法  | 暗殺者の跳躍   |
+| TalonR  | Shadow Assault   | 暗影突袭    | 暗影突襲  | 暗影突袭  | シャドウアサルト |
+
+  
+### Taric
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Bravado           | 正气凌人  | 智勇雙全  | 智勇双全  | ブラバド        |
+| TaricQ  | Starlight's Touch | 星光之触  | 星光之觸  | 星光之触  | スターライトタッチ   |
+| TaricW  | Bastion           | 坚毅壁垒  | 雙星壁壘  | 双星壁垒  | バスティオン      |
+| TaricE  | Dazzle            | 炫光    | 失能眩光  | 失能眩光  | ダズル         |
+| TaricR  | Cosmic Radiance   | 宇宙之辉  | 宇宙光彩  | 宇宙光彩  | コズミックレディアンス |
+
+
+### Teemo
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive      | Guerrilla Warfare | 游击队军备 | 約德爾游擊隊 | 约德尔游击队 | やぶからヨードル |
+| BlindingDart | Blinding Dart     | 致盲吹箭  | 致盲吹箭   | 致盲吹箭   | 目つぶしダーツ  |
+| MoveQuick    | Move Quick        | 小莫快跑  | 衝刺     | 冲刺     | 駆け足！     |
+| ToxicShot    | Toxic Shot        | 毒性射击  | 劇毒射擊   | 剧毒射击   | 毒たっぷり吹き矢 |
+| TeemoRCast   | Noxious Trap      | 种蘑菇   | 毒性陷阱   | 毒性陷阱   | 毒キノコ     |
+
+
+### Thresh
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive      | Damnation      | 地狱诅咒  | 靈魂饗宴  | 灵魂飨宴  | 魂の束縛  |
+| ThreshQ      | Death Sentence | 死亡判决  | 死亡宣告  | 死亡宣告  | 死の宣告  |
+| ThreshW      | Dark Passage   | 魂引之灯  | 鬼影燈籠  | 鬼影灯笼  | 嘆きの魂灯 |
+| ThreshE      | Flay           | 厄运钟摆  | 懾魂掃蕩  | 慑魂扫荡  | 絶望の鎖  |
+| ThreshRPenta | The Box        | 幽冥监牢  | 惡靈領域  | 恶灵领域  | 魂の牢獄  |
+
+
+### Tristana
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive   | Draw a Bead      | 瞄准    | 校準射擊  | 校准射击  | ドロー＆グロー   |
+| TristanaQ | Rapid Fire       | 急速射击  | 急速射擊  | 急速射击  | ラピッドファイア  |
+| TristanaW | Rocket Jump      | 火箭跳跃  | 火箭跳躍  | 火箭跳跃  | ロケットジャンプ  |
+| TristanaE | Explosive Charge | 爆炸火花  | 爆炸射擊  | 爆炸射击  | ヨードルグレネード |
+| TristanaR | Buster Shot      | 毁灭射击  | 毀滅射擊  | 毁灭射击  | バスターショット  |
+
+
+### Trundle
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive           | King's Tribute | 国王的贡品 | 帝王獻祭  | 帝王献祭  | 王への貢物  |
+| TrundleTrollSmash | Chomp          | 利齿撕咬  | 狂野撕咬  | 狂野撕咬  | 咬み付き   |
+| trundledesecrate  | Frozen Domain  | 冰封领域  | 極凍領地  | 极冻领地  | 凍てつく大地 |
+| TrundleCircle     | Pillar of Ice  | 寒冰之柱  | 狡詰冰柱  | 狡诘冰柱  | 氷冷の柱   |
+| TrundlePain       | Subjugate      | 强权至上  | 盛怒霸體  | 盛怒霸体  | 暴虐なる搾取 |
+
+
+### Tryndamere
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive     | Battle Fury    | 战斗狂怒  | 戰鬥狂怒  | 战斗狂怒  | 戦場の咆哮    |
+| TryndamereQ | Bloodlust      | 嗜血杀戮  | 嗜血殺戮  | 嗜血杀戮  | 血の欲望     |
+| TryndamereW | Mocking Shout  | 蔑视    | 嘲諷    | 嘲讽    | 嘲りの叫び    |
+| TryndamereE | Spinning Slash | 旋风斩   | 旋風斬   | 旋风斩   | スピンスラッシュ |
+| UndyingRage | Undying Rage   | 无尽怒火  | 無盡怒火  | 无尽怒火  | 不死の憤激    |
+
+
+### TwistedFate
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive         | Loaded Dice  | 灌铅骰子  | 灌鉛骰子  | 灌铅骰子  | イカサマダイス |
+| WildCards       | Wild Cards   | 万能牌   | 萬能牌   | 万能牌   | ワイルドカード |
+| PickACard       | Pick a Card  | 选牌    | 選牌    | 选牌    | ドロー     |
+| CardmasterStack | Stacked Deck | 卡牌骗术  | 卡牌騙術  | 卡牌骗术  | スタックデッキ |
+| Destiny         | Destiny      | 命运    | 命運    | 命运    | デスティニー  |
+
+
+### Twitch
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive             | Deadly Venom   | 死亡毒液  | 毒性爆發      | 毒性爆发      | スゴイ毒ダ！   |
+| TwitchHideInShadows | Ambush         | 埋伏    | 潛伏        | 潜伏        | オイラだヨ！   |
+| TwitchVenomCask     | Venom Cask     | 剧毒之桶  | 虛弱之毒      | 虚弱之毒      | コイツを食らエ！ |
+| TwitchExpunge       | Contaminate    | 毒性爆发  | 毒性爆發      | 毒性爆发      | ボーン！     |
+| TwitchFullAutomatic | Spray and Pray | 火力全开  | 噴射，然後祈禱吧！ | 喷射，然后祈祷吧！ | ヒャッハー！   |
+
