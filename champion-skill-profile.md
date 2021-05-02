@@ -12,20 +12,21 @@ languages = ['zh_CN', 'zh_TW', 'en_US']
 
 champion_list = fetch_data(f"http://ddragon.leagueoflegends.com/cdn/{version}/data/en_US/champion.json")
 
-for lang in languages:
-    champion = [e for e in champion_list['data']][1]
-    champion_data = fetch_data(f"http://ddragon.leagueoflegends.com/cdn/{version}/data/{lang}/champion/{champion}.json")
-    spells_data = champion_data['data'][champion]['spells']
+for x in range(4):
+    for lang in languages:
+        champion = [e for e in champion_list['data']][x]
+        champion_data = fetch_data(f"http://ddragon.leagueoflegends.com/cdn/{version}/data/{lang}/champion/{champion}.json")
+        spells_data = champion_data['data'][champion]['spells']
 
-    for i in range(len(spells_data)):
-        spells_list.append({"id": spells_data[i]['id']})
-        spells_list[i][f"{lang}"] = spells_data[i]['name']
-    
-print(spells_list)
+        for i in range(len(spells_data)):
+            if len(spells_list) < len(spells_data): 
+                spells_list.append({"id": spells_data[i]['id']}) 
+            spells_list[i][f"{lang}"] = spells_data[i]['name']
 
-# filename = f"D:\\champion_{languages}_{champion}.txt"
-# with open(filename, 'w') as f:
-#     json.dump(result, f)
+        filename = f"D:\\WindowsTemp\\USER\\XHXIAIEIN\\Desktop\\spells_{champion}.txt"
+        with open(filename, 'w') as f:
+            json.dump(spells_list, f)
+
 ```
 
 ### Aatrox 
