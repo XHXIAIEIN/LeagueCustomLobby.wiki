@@ -55,50 +55,52 @@ for x in range(5):
   
 ### Aatrox 
 
-| id      | en_US            | zh_CN    | zh_TW    | zh_MY    | ja_JP    |
-|:--------|:-----------------|:---------|:---------|:---------|:---------|
-| Deathbringer Stance | passive | 死兆の構え    | 赐死剑气  | 冥使剑姿  | 冥使劍姿  |
-| The Darkin Blade    | AatroxQ | ダーキンブレード | 暗裔利刃  | 冥血邪剑  | 冥血邪劍  |
-| Infernal Chains     | AatroxW | 炎獄の鎖     | 恶火束链  | 冥府血链  | 冥府血鏈  |
-| Umbral Dash         | AatroxE | 影進撃      | 暗影冲决  | 冥影冲锋  | 冥影衝鋒  |
-| World Ender         | AatroxR | ワールドエンダー | 大灭    | 剑魔灭世  | 劍魔滅世  |
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Deathbringer Stance | 赐死剑气  | 冥使劍姿  | 冥使剑姿  | 死兆の構え    |
+| AatroxQ | The Darkin Blade    | 暗裔利刃  | 冥血邪劍  | 冥血邪剑  | ダーキンブレード |
+| AatroxW | Infernal Chains     | 恶火束链  | 冥府血鏈  | 冥府血链  | 炎獄の鎖     |
+| AatroxE | Umbral Dash         | 暗影冲决  | 冥影衝鋒  | 冥影冲锋  | 影進撃      |
+| AatroxR | World Ender         | 大灭      | 劍魔滅世  | 剑魔灭世  | ワールドエンダー |
 
 ### Ahri  
-| id                 | en_US            | zh_CN    | zh_TW | zh_MY | ja_JP     |
-|:-------------------|:-----------------|:---------|:------|:------|:----------|
-| Essence Theft    | passive            | 生気吸引      | 摄魂夺魄  | 销魂    | 銷魂    |
-| Orb of Deception | AhriOrbofDeception | 幻惑のオーブ    | 欺诈宝珠  | 幻玉    | 幻玉    |
-| Fox-Fire         | AhriFoxFire        | フォックスファイア | 妖异狐火  | 魅火    | 魅火    |
-| Charm            | AhriSeduce         | チャーム      | 魅惑妖术  | 倾城    | 傾城    |
-| Spirit Rush      | AhriTumble         | スピリットラッシュ | 灵魄突袭  | 飞仙    | 飛仙    |
+
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive            | Essence Theft    | 摄魂夺魄  | 銷魂    | 销魂    | 生気吸引      |
+| AhriOrbofDeception | Orb of Deception | 欺诈宝珠  | 幻玉    | 幻玉    | 幻惑のオーブ    |
+| AhriFoxFire        | Fox-Fire         | 妖异狐火  | 魅火    | 魅火    | フォックスファイア |
+| AhriSeduce         | Charm            | 魅惑妖术  | 傾城    | 倾城    | チャーム      |
+| AhriTumble         | Spirit Rush      | 灵魄突袭  | 飛仙    | 飞仙    | スピリットラッシュ |
 
 ### Akali  
 
-| id     | en_US             | zh_CN                 | zh_TW      | zh_MY      | ja_JP      |
-|:-------|:------------------|:----------------------|:-----------|:-----------|:-----------|
-| Assassin's Mark   | passive | 刺客の刻印 | 我流忍法！潜龙印    | 刺客印记  | 刺客印記  |
-| Five Point Strike | AkaliQ  | 五連苦無  | 我流奥义！寒影     | 落掷苦无  | 落擲苦無  |
-| Twilight Shroud   | AkaliW  | 黄昏の帳  | 我流奥义！霞阵     | 暮光朦影  | 暮光朦影  |
-| Shuriken Flip     | AkaliE  | 翻身手裏剣 | 我流奥义！隼舞     | 离群手里剑 | 離群手裡劍 |
-| Perfect Execution | AkaliR  | 完遂    | 我流秘奥义！表里杀缭乱 | 无瑕追击  | 無瑕追擊  |
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Assassin's Mark   | 我流忍法！潜龙印    | 刺客印記  | 刺客印记  | 刺客の刻印 |
+| AkaliQ  | Five Point Strike | 我流奥义！寒影     | 落擲苦無  | 落掷苦无  | 五連苦無  |
+| AkaliW  | Twilight Shroud   | 我流奥义！霞阵     | 暮光朦影  | 暮光朦影  | 黄昏の帳  |
+| AkaliE  | Shuriken Flip     | 我流奥义！隼舞     | 離群手裡劍 | 离群手里剑 | 翻身手裏剣 |
+| AkaliR  | Perfect Execution | 我流秘奥义！表里杀缭乱 | 無瑕追擊  | 无瑕追击  | 完遂    |
 
 ### Alistar
-| id           | en_US         | zh_CN    | zh_TW    | zh_MY    | ja_JP     |
-|:-------------|:--------------|:---------|:---------|:---------|:----------|
-| Triumphant Roar  | passive       | 戦士の咆哮 | 凯旋怒吼  | 胜利怒吼  | 勝利怒吼  |
-| Pulverize        | Pulverize     | 圧砕    | 大地粉碎  | 大地粉碎  | 大地粉碎  |
-| Headbutt         | Headbutt      | 頭突き   | 野蛮冲撞  | 野蛮冲撞  | 野蠻衝撞  |
-| Trample          | AlistarE      | 踏破    | 践踏    | 蛮牛之力  | 蠻牛之力  |
-| Unbreakable Will | FerociousHowl | 不屈の意志 | 坚定意志  | 坚定意志  | 堅定意志  |
+
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive       | Triumphant Roar  | 凯旋怒吼  | 勝利怒吼  | 胜利怒吼  | 戦士の咆哮 |
+| Pulverize     | Pulverize        | 大地粉碎  | 大地粉碎  | 大地粉碎  | 圧砕    |
+| Headbutt      | Headbutt         | 野蛮冲撞  | 野蠻衝撞  | 野蛮冲撞  | 頭突き   |
+| AlistarE      | Trample          | 践踏    | 蠻牛之力  | 蛮牛之力  | 踏破    |
+| FerociousHowl | Unbreakable Will | 坚定意志  | 堅定意志  | 坚定意志  | 不屈の意志 |
 
 ### Amumu  
 
-| id                 | en_US                  | zh_CN        | zh_TW      | zh_MY      | ja_JP       |
-|:-------------------|:-----------------------|:-------------|:-----------|:-----------|:------------|
-| Cursed Touch           | passive            | 呪いの手       | 诅咒之触   | 诅咒之触  | 詛咒之觸  |
-| Bandage Toss           | BandageToss        | 絡みつく包帯     | 绷带牵引   | 绷带牵引  | 繃帶牽引  |
-| Despair                | AuraofDespair      | めそめそ       | 绝望光环   | 绝望    | 絕望    |
-| Tantrum                | Tantrum            | だだっこ       | 阿木木的愤怒 | 愤怒    | 憤怒    |
-| Curse of the Sad Mummy | CurseoftheSadMummy | めそめそミイラの呪い | 木乃伊之咒  | 木乃伊之咒 | 木乃伊之咒 |
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive            | Cursed Touch           | 诅咒之触   | 詛咒之觸  | 诅咒之触  | 呪いの手       |
+| BandageToss        | Bandage Toss           | 绷带牵引   | 繃帶牽引  | 绷带牵引  | 絡みつく包帯     |
+| AuraofDespair      | Despair                | 绝望光环   | 絕望    | 绝望    | めそめそ       |
+| Tantrum            | Tantrum                | 阿木木的愤怒 | 憤怒    | 愤怒    | だだっこ       |
+| CurseoftheSadMummy | Curse of the Sad Mummy | 木乃伊之咒  | 木乃伊之咒 | 木乃伊之咒 | めそめそミイラの呪い |
 
 
