@@ -12,6 +12,7 @@ languages = ['en_US', 'zh_CN', 'zh_TW','zh_MY', 'ja_JP']
 
 champion_list = fetch_data(f"http://ddragon.leagueoflegends.com/cdn/{version}/data/en_US/champion.json")
 
+# len(champion_list['data'])
 for x in range(5):
     spells_list = []
     champion = [e for e in champion_list['data']][x]
