@@ -11,7 +11,6 @@ version = '11.9.1'
 languages = ['en_US', 'zh_CN', 'zh_TW','zh_MY', 'ja_JP']
 
 champion_list = fetch_data(f"http://ddragon.leagueoflegends.com/cdn/{version}/data/en_US/champion.json")
-spells_list = []
 
 for x in range(5):
     spells_list = []
