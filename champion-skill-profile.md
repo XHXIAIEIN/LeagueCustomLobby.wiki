@@ -1155,3 +1155,191 @@ for x in range(5):
 | RyzeW        | Rune Prison    | 符文禁锢  | 符文禁錮  | 符文禁锢  | ルーンプリズン  |
 | RyzeE        | Spell Flux     | 法术涌动  | 法術湧動  | 法术涌动  | スペルフラックス |
 | RyzeR        | Realm Warp     | 曲境折跃  | 扭轉之境  | 扭转之境  | ポータルワープ  |
+
+
+### Samira
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Daredevil Impulse | 悍勇本色  | 敢死風采  | 敢死风采  | デアデビルインパルス |
+| SamiraQ | Flair             | 交火    | 狂戰本能  | 狂战本能  | フレア        |
+| SamiraW | Blade Whirl       | 锋旋    | 劍刃風暴  | 剑刃风暴  | ブレードワール    |
+| SamiraE | Wild Rush         | 狂飙    | 狂野突進  | 狂野突进  | ワイルドラッシュ   |
+| SamiraR | Inferno Trigger   | 炼狱扳机  | 地獄火狂襲 | 地狱火狂袭 | インフェルノトリガー |
+
+
+### Sejuani
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive  | Fury of the North | 北地之怒  | 北境之怒  | 北境之怒  | 極北の激憤      |
+| SejuaniQ | Arctic Assault    | 极寒突袭  | 極地衝刺  | 极地冲刺  | 猪突凍進       |
+| SejuaniW | Winter's Wrath    | 凛冬之怒  | 凜冬狂怒  | 凛冬狂怒  | 氷河の怒り      |
+| SejuaniE | Permafrost        | 永冻领域  | 永恆凍土  | 永恒冻土  | 永久凍土       |
+| SejuaniR | Glacial Prison    | 极冰寒狱  | 冰河籠牢  | 冰河笼牢  | グレイシャルプリズン |
+
+
+### Senna
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Absolution              | 赦除    | 赦罪    | 赦罪    | 魂の赦し       |
+| SennaQ  | Piercing Darkness       | 黑暗洞灭  | 刺骨幽闇  | 刺骨幽闇  | ピアシングダークネス |
+| SennaW  | Last Embrace            | 无尽厮守  | 終末之擁  | 终末之拥  | 最期の抱擁      |
+| SennaE  | Curse of the Black Mist | 黑雾咒附  | 黯霧詛咒  | 黯雾诅咒  | 黒き霧の呪い     |
+| SennaR  | Dawning Shadow          | 暗影燎原  | 黎明之影  | 黎明之影  | ドーニングシャドウ  |
+
+
+### Seraphine
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive    | Stage Presence | 星光漫射  | 耀眼星光     | 耀眼星光     | ステージプレゼンス |
+| SeraphineQ | High Note      | 清籁穿云  | 樂音高亢     | 乐音高亢     | ハイノート     |
+| SeraphineW | Surround Sound | 聚和心声  | 繞樑歌聲     | 绕梁歌声     | サラウンドサウンド |
+| SeraphineE | Beat Drop      | 增幅节拍  | 迷人節奏     | 迷人节奏     | ビートドロップ   |
+| SeraphineR | Encore         | 炫音返场  | 要不要來首安可曲 | 要不要来首安可曲 | アンコール     |
+
+
+### Sett
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Pit Grit         | 沙场豪情  | 恆毅之泉  | 恒毅之泉  | ファイティングスピリット |
+| SettQ   | Knuckle Down     | 屈人之威  | 懾人猛拳  | 慑人猛拳  | ナックルダウン      |
+| SettW   | Haymaker         | 蓄意轰拳  | 獸魂轟拳  | 兽魂轰拳  | ヘイメイカー       |
+| SettE   | Facebreaker      | 强手裂颅  | 碎顱猛擊  | 碎颅猛击  | フェイスブレイカー    |
+| SettR   | The Show Stopper | 叹为观止  | 嘆為觀止  | 叹为观止  | ショーストッパー     |
+
+
+### Shaco
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive         | Backstab        | 背刺    | 背刺    | 背刺    | バックスタブ  |
+| Deceive         | Deceive         | 欺诈魔术  | 欺詐魔術  | 欺诈魔术  | 幻惑      |
+| JackInTheBox    | Jack In The Box | 惊吓魔盒  | 驚嚇魔盒  | 惊吓魔盒  | びっくり箱   |
+| TwoShivPoison   | Two-Shiv Poison | 双面毒刃  | 雙面毒刃  | 双面毒刃  | ポイズンダガー |
+| HallucinateFull | Hallucinate     | 幻像    | 幻象    | 幻象    | ハルシネイト  |
+
+
+### Shen
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Ki Barrier       | 忍法！气合盾    | 凝氣盾   | 凝气盾   | 内気功   |
+| ShenQ   | Twilight Assault | 奥义！暮临     | 暮光強襲  | 暮光强袭  | 護刃招来  |
+| ShenW   | Spirit's Refuge  | 奥义！魂佑     | 靈氣庇護  | 灵气庇护  | 防人の帳  |
+| ShenE   | Shadow Dash      | 奥义！影缚     | 影襲    | 影袭    | 殺気駆け  |
+| ShenR   | Stand United     | 秘奥义！慈悲度魂落 | 並肩作戰  | 并肩作战  | 瞬身護法  |
+
+
+### Shyvana
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive               | Fury of the Dragonborn | 龙族之怒  | 龍裔之怒  | 龙裔之怒  | 龍血の憤怒   |
+| ShyvanaDoubleAttack   | Twin Bite              | 龙牙突刺  | 雙龍聚首  | 双龙聚首  | ツインバイト  |
+| ShyvanaImmolationAura | Burnout                | 烈火燎原  | 聖龍怒火  | 圣龙怒火  | バーンアウト  |
+| ShyvanaFireball       | Flame Breath           | 烈焰吐息  | 龍之吐息  | 龙之吐息  | フレイムブレス |
+| ShyvanaTransformCast  | Dragon's Descent       | 魔龙降世  | 真龍轉生  | 真龙转生  | 龍族の血統   |
+
+
+### Singed
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive        | Noxious Slipstream | 剧毒冲流  | 毒氣推進  | 毒气推进  | スリップストリーム |
+| PoisonTrail    | Poison Trail       | 剧毒踪迹  | 劇毒蹤跡  | 剧毒踪迹  | 毒の軌跡      |
+| MegaAdhesive   | Mega Adhesive      | 强力粘胶  | 強力粘膠  | 强力粘胶  | 強力粘着剤     |
+| Fling          | Fling              | 过肩摔   | 過肩摔   | 过肩摔   | すくい投げ     |
+| InsanityPotion | Insanity Potion    | 疯狂药剂  | 瘋狂藥劑  | 疯狂药剂  | 狂人のポーション  |
+
+
+### Sion
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Glory in Death        | 死亡荣耀  | 光榮戰死  | 光荣战死  | 名誉ある死  |
+| SionQ   | Decimating Smash      | 残虐猛击  | 巨幅毀滅  | 巨幅毁灭  | 破滅の斧   |
+| SionW   | Soul Furnace          | 灵魂熔炉  | 魂魄熔爐  | 魂魄熔炉  | 魂の炉心   |
+| SionE   | Roar of the Slayer    | 杀手怒吼  | 殺戮怒吼  | 杀戮怒吼  | 殺意の雄叫び |
+| SionR   | Unstoppable Onslaught | 蛮横冲撞  | 猛烈狂擊  | 猛烈狂击  | 猪突猛進   |
+
+
+### Sivir
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Fleet of Foot   | 敏锐疾行  | 戰鬥動能  | 战斗动能  | 戦駆け       |
+| SivirQ  | Boomerang Blade | 回旋之刃  | 迴旋之刃  | 回旋之刃  | ブーメランブレード |
+| SivirW  | Ricochet        | 弹射    | 十字彈射  | 十字弹射  | 跳刃        |
+| SivirE  | Spell Shield    | 法术护盾  | 法術護盾  | 法术护盾  | スペルシールド   |
+| SivirR  | On The Hunt     | 狩猎    | 狩獵    | 狩猎    | 戦姫の号令     |
+
+
+### Skarner
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive              | Crystal Spires          | 水晶尖塔  | 水晶尖塔  | 水晶尖塔  | クリスタルスピア   |
+| SkarnerVirulentSlash | Crystal Slash           | 水晶横扫  | 水晶斬擊  | 水晶斩击  | クリスタルスラッシュ |
+| SkarnerExoskeleton   | Crystalline Exoskeleton | 水晶蝎甲  | 結晶骨骼  | 结晶骨骼  | クリスタリング    |
+| SkarnerFracture      | Fracture                | 晶体破碎  | 水晶塵爆  | 水晶尘爆  | フラクチャー     |
+| SkarnerImpale        | Impale                  | 晶状毒刺  | 蠍尾穿刺  | 蝎尾穿刺  | インペイル      |
+
+
+### Sona
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Power Chord          | 能量和弦  | 力量和絃  | 力量和弦  | パワーコード     |
+| SonaQ   | Hymn of Valor        | 英勇赞美诗 | 英勇讚美詩 | 英勇赞美诗 | ヒム・オブ・ヴァロー |
+| SonaW   | Aria of Perseverance | 坚毅咏叹调 | 堅毅詠嘆調 | 坚毅咏叹调 | パーセヴァランス   |
+| SonaE   | Song of Celerity     | 迅捷奏鸣曲 | 迅捷奏鳴曲 | 迅捷奏鸣曲 | セレリティ      |
+| SonaR   | Crescendo            | 狂舞终乐章 | 狂舞終樂章 | 狂舞终乐章 | クレッシェンド    |
+
+
+### Soraka
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Salvation       | 拯救    | 群星指路  | 群星指路  | 救済の足音  |
+| SorakaQ | Starcall        | 流星坠落  | 殞星召喚  | 殒星召唤  | 星のささやき |
+| SorakaW | Astral Infusion | 星之灌注  | 星之祝福  | 星之祝福  | 星霊の癒し  |
+| SorakaE | Equinox         | 星体结界  | 寂靜星河  | 寂静星河  | 星の静寂   |
+| SorakaR | Wish            | 祈愿    | 祈願    | 祈愿    | 星に願いを  |
+
+
+### Swain
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Ravenous Flock    | 狂食鸦群  | 群鴉盛宴  | 群鸦盛宴  | 恐襲の魔鴉 |
+| SwainQ  | Death's Hand      | 解脱之触  | 靈魂拷問  | 灵魂拷问  | 死の手   |
+| SwainW  | Vision of Empire  | 帝国视界  | 真知魔眼  | 真知魔眼  | 帝国の眼  |
+| SwainE  | Nevermove         | 永不复行  | 影之爪   | 影之爪   | 束縛の爪  |
+| SwainR  | Demonic Ascension | 恶魔升华  | 魔君降生  | 魔君降生  | 魔帝戴冠  |
+
+
+### Sylas
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Petricite Burst  | 破敌禁法  | 反魔法英石衝擊     | 反魔法英石冲击     | ペトリサイトバースト |
+| SylasQ  | Chain Lash       | 锁链鞭击  | 鍊斬          | 链斩          | 鎖の鞭        |
+| SylasW  | Kingslayer       | 弑君突刺  | 弒君之道        | 弑君之道        | 王殺し        |
+| SylasE  | Abscond / Abduct | 潜掠/强掳 | 逆罪突進 / 罪獄鍊罰 | 逆罪突进 / 罪狱链罚 | 逃亡/拉致      |
+| SylasR  | Hijack           | 其人之道  | 盜技禁鍊        | 盗技禁链        | 乗っ取り       |
+
+
+### Syndra
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Transcendent     | 卓尔不凡  | 卓越    | 卓越    | 絶大なる魔力  |
+| SyndraQ | Dark Sphere      | 暗黑法球  | 黑暗星體  | 黑暗星体  | ダークスフィア |
+| SyndraW | Force of Will    | 驱使念力  | 意志之力  | 意志之力  | ダークフォース |
+| SyndraE | Scatter the Weak | 弱者退散  | 虛弱潰散  | 虚弱溃散  | 闇の波導    |
+| SyndraR | Unleashed Power  | 能量倾泻  | 超能解放  | 超能解放  | 魔力の奔流   |
+
