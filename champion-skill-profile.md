@@ -24,7 +24,6 @@ for lang in languages:
 ```
 
 ### Aatrox 
-
 | id      | zh_CN    | zh_TW    | en_US            |  
 | :------ | :------- | :------- | :--------------- |  
 | AatroxQ | 暗裔利刃 | 冥血邪劍 | The Darkin Blade |  
@@ -32,4 +31,10 @@ for lang in languages:
 | AatroxE | 暗影冲决 | 冥影衝鋒 | Umbral Dash      |  
 | AatroxR | 大灭     | 劍魔滅世 | World Ender      |  
 
-
+### Ahri  
+| id                 | zh_CN    |  zh_TW  | en_US            |
+| :----------------- | :------- |  :----- | :--------------- |
+| AhriOrbofDeception | 欺诈宝珠 |  幻玉   | Orb of Deception |
+| AhriFoxFire        | 妖异狐火 |  魅火   | Fox-Fire         |
+| AhriSeduce         | 魅惑妖术 |  傾城   | Charm            |
+| AhriTumble         | 灵魄突袭 |  飛仙   | Spirit Rush      |
