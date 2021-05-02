@@ -8,17 +8,6 @@ def fetch_data(url):
     with request.urlopen(request.Request(url)) as f: return json.loads(f.read().decode('utf-8'))
 
 version = '11.9.1'
-languages = ['zh_CN', 'zh_TW', 'en_US']
-
-champion_list = fetch_data(f"http://ddragon.leagueoflegends.com/cdn/{version}/data/en_US/champion.json")
-
-from urllib import request
-import json
-
-def fetch_data(url): 
-    with request.urlopen(request.Request(url)) as f: return json.loads(f.read().decode('utf-8'))
-
-version = '11.9.1'
 languages = ['en_US', 'zh_CN', 'zh_TW','zh_MY', 'ja_JP']
 
 champion_list = fetch_data(f"http://ddragon.leagueoflegends.com/cdn/{version}/data/en_US/champion.json")
