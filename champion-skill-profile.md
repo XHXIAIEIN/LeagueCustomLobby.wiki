@@ -967,3 +967,191 @@ for x in range(5):
 | NunuW   | Biggest Snowball Ever! | 史上最大雪球！  | 巨無霸雪球！  | 巨无霸雪球！  | 超特大の雪玉！    |
 | NunuE   | Snowball Barrage       | 雪球飞射     | 雪球連擊    | 雪球连击    | 雪玉連射       |
 | NunuR   | Absolute Zero          | 绝对零度     | 絕對零度    | 绝对零度    | アブソリュート・ゼロ |
+
+
+
+### Olaf
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive             | Berserker Rage  | 狂战之怒  | 狂戰之怒  | 狂战之怒  | 狂戦士の怒り |
+| OlafAxeThrowCast    | Undertow        | 逆流投掷  | 逆流投擲  | 逆流投掷  | 斧投げ    |
+| OlafFrenziedStrikes | Vicious Strikes | 残暴打击  | 殘暴打擊  | 残暴打击  | 残忍な斧   |
+| OlafRecklessStrike  | Reckless Swing  | 鲁莽挥击  | 魯莽揮擊  | 鲁莽挥击  | 捨て身切り  |
+| OlafRagnarok        | Ragnarok        | 诸神黄昏  | 諸神黃昏  | 诸神黄昏  | ラグナロク  |
+
+
+### Orianna
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive                 | Clockwork Windup    | 发条协奏   | 魔法發條    | 魔法发条    | ぜんまい仕掛け        |
+| OrianaIzunaCommand      | Command: Attack     | 指令：攻击  | 指令：貫穿   | 指令：贯穿   | オーダー: 攻撃       |
+| OrianaDissonanceCommand | Command: Dissonance | 指令：杂音  | 指令：失衡   | 指令：失衡   | オーダー: 乱磁場      |
+| OrianaRedactCommand     | Command: Protect    | 指令：防卫  | 指令：守護   | 指令：守护   | オーダー: 防御       |
+| OrianaDetonateCommand   | Command: Shockwave  | 指令：冲击波 | 終極指令：脈衝 | 终极指令：脉冲 | オーダー: ショックウェーブ |
+
+
+### Ornn
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Living Forge          | 活体锻炉    | 活火爐    | 活火炉    | 歩く鍛冶場   |
+| OrnnQ   | Volcanic Rupture      | 火山突堑    | 火山脈動   | 火山脉动   | 溶岩隆起    |
+| OrnnW   | Bellows Breath        | 风箱炎息    | 熾焰吹息   | 炽焰吹息   | ふいごの息   |
+| OrnnE   | Searing Charge        | 炽烈冲锋    | 熔岩俯衝   | 熔岩俯冲   | 灼熱の突撃   |
+| OrnnR   | Call of the Forge God | 熔铸之神的召唤 | 鑄火者的呼喚 | 铸火者的呼唤 | 鍛冶神の呼び声 |
+
+  
+### Pantheon
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive   | Mortal Will    | 矢志不退  | 凡人堅志  | 凡人坚志  | 定命の意志   |
+| PantheonQ | Comet Spear    | 贯星长枪  | 彗星戰矛  | 彗星战矛  | 彗星の槍    |
+| PantheonW | Shield Vault   | 斗盾跃击  | 盾之躍擊  | 盾之跃击  | 跳撃の盾    |
+| PantheonE | Aegis Assault  | 神佑枪阵  | 聖盾猛襲  | 圣盾猛袭  | イージスの猛攻 |
+| PantheonR | Grand Starfall | 大荒星陨  | 星殞衝擊  | 星殒冲击  | 偉大なる星路  |
+
+
+### Poppy
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Iron Ambassador    | 钢铁大使  | 鋼鐵使者  | 钢铁使者  | 鋼鉄の大使     |
+| PoppyQ  | Hammer Shock       | 圣锤猛击  | 戰槌衝擊  | 战槌冲击  | ハンマーショック  |
+| PoppyW  | Steadfast Presence | 坚定风采  | 堅定不移  | 坚定不移  | ステッドファスト  |
+| PoppyE  | Heroic Charge      | 英勇冲锋  | 英勇衝鋒  | 英勇冲锋  | ヒロイックチャージ |
+| PoppyR  | Keeper's Verdict   | 持卫的裁决 | 守護者裁決 | 守护者裁决 | 守護者の鉄鎚    
+
+
+### Pyke
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Gift of the Drowned Ones | 溺水之幸  | 血港淹禮  | 血港淹礼  | 沈みし者の力    |
+| PykeQ   | Bone Skewer              | 透骨尖钉  | 刺骨串叉  | 刺骨串叉  | ボーンスキューア  |
+| PykeW   | Ghostwater Dive          | 幽潭潜行  | 幽海深潛  | 幽海深潜  | ゴーストウォーター |
+| PykeE   | Phantom Undertow         | 魅影浪洄  | 溺流鬼影  | 溺流鬼影  | 亡者の引き波    |
+| PykeR   | Death From Below         | 涌泉之恨  | 汪洋死域  | 汪洋死域  | 水底の急襲     |
+
+
+### Qiyana
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Royal Privilege                 | 凌人贵气          | 皇家特權            | 皇家特权            | 女帝の威風             |
+| QiyanaQ | Elemental Wrath / Edge of Ixtal | 元素之怒 / 以绪塔尔之锋 | 元素之怒 / 伊克斯塔爾迴旋刀 | 元素之怒 / 伊克斯塔尔回旋刀 | エレメントの怒り/イシュタルの切先 |
+| QiyanaW | Terrashape                      | 方圆塑令          | 元素之形            | 元素之形            | 大地の力              |
+| QiyanaE | Audacity                        | 天纵之勇          | 勇往直前            | 勇往直前            | 俊烈                |
+| QiyanaR | Supreme Display of Talent       | 惊才绝景          | 大顯身手            | 大显身手            | 天賦絢爛              |
+
+
+### Quinn
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Harrier            | 侵扰    | 追獵印記  | 追猎印记  | 鷲匠    |
+| QuinnQ  | Blinding Assault   | 炫目攻势  | 飛鷹突擊  | 飞鹰突击  | 暗闇の強襲 |
+| QuinnW  | Heightened Senses  | 敏锐感知  | 強化感知  | 强化感知  | 鷲の眼   |
+| QuinnE  | Vault              | 旋翔掠杀  | 完美奇襲  | 完美奇袭  | 飛翔撃   |
+| QuinnR  | Behind Enemy Lines | 深入敌后  | 絕命殺戮  | 绝命杀戮  | 相棒    |
+
+
+### Rakan
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Fey Feathers   | 异色羽裳  | 奇異羽篷  | 奇异羽篷  | 神秘の翼     |
+| RakanQ  | Gleaming Quill | 微光飞翎  | 癒光飛翎  | 愈光飞翎  | キラリ羽根    |
+| RakanW  | Grand Entrance | 盛大登场  | 盛大登場  | 盛大登场  | 華麗なる登場   |
+| RakanE  | Battle Dance   | 轻舞成双  | 戰鬥舞踊  | 战斗舞踊  | バトルダンス   |
+| RakanR  | The Quickness  | 惊鸿过隙  | 迷心迅步  | 迷心迅步  | みんなオレに夢中 |
+
+
+### Rammus
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive           | Spiked Shell        | 锥刺甲壳  | 錐刺甲殼  | 锥刺甲壳  | トゲトゲ   |
+| PowerBall         | Powerball           | 动力冲刺  | 動力衝刺  | 动力冲刺  | ころころ   |
+| DefensiveBallCurl | Defensive Ball Curl | 尖刺防御  | 尖刺防禦  | 尖刺防御  | かたくなる  |
+| PuncturingTaunt   | Frenzying Taunt     | 狂乱嘲讽  | 披甲怒嘲  | 披甲怒嘲  | ぴりぴり   |
+| Tremors2          | Soaring Slam        | 冲天猛撞  | 飛天動地  | 飞天动地  | どーんどーん |
+
+
+### RekSai
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive        | Fury of the Xer'Sai         | 艾克塞之怒       | 憤怒沙蟲      | 愤怒沙虫      | ゼル＝サイの怒り   |
+| RekSaiQ        | Queen's Wrath / Prey Seeker | 女王之怒 / 猎物搜寻 | 女王之怒/尋找獵物 | 女王之怒/寻找猎物 | 女王の怒り/獲物定め |
+| RekSaiW        | Burrow / Un-burrow          | 遁地 / 破土而出   | 深掘/猛襲     | 深掘/猛袭     | 潜伏/襲撃      |
+| RekSaiE        | Furious Bite / Tunnel       | 狂野之噬 / 挖掘隧道 | 狂食/翻山     | 狂食/翻山     | 激情の牙/掘削    |
+| RekSaiRWrapper | Void Rush                   | 虚空猛冲        | 虛空疾行      | 虚空疾行      | ヴォイドラッシュ   |
+
+
+### Rell
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive        | Break the Mold         | 溃敌沉力   | 破鑄者     | 破铸者     | 革新の鬨        |
+| RellQ          | Shattering Strike      | 裂阵     | 鐵碎之擊    | 铁碎之击    | 破鋼撃         |
+| RellW_Dismount | Ferromancy: Crash Down | 驭铁术：轰落 | 馭鐵之術：解構 | 驭铁之术：解构 | フェロマンシー: 装着 |
+| RellE          | Attract and Repel      | 挥斥     | 相吸相斥    | 相吸相斥    | 鋼の絆/排撃      |
+| RellR          | Magnet Storm           | 极涌     | 磁能風暴    | 磁能风暴    | 磁気嵐流        |
+
+
+### Renekton
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive                  | Reign of Anger    | 怒之领域  | 怒不可遏  | 怒不可遏  | 激情の支配        |
+| RenektonCleave           | Cull the Meek     | 暴君狂击  | 弱肉強食  | 弱肉强食  | ミートカット       |
+| RenektonPreExecute       | Ruthless Predator | 冷酷捕猎  | 庖丁解牛  | 庖丁解牛  | メッタ斬り        |
+| RenektonSliceAndDice     | Slice and Dice    | 横冲直撞  | 大切八塊  | 大切八块  | スライス・アンド・ダイス |
+| RenektonReignOfTheTyrant | Dominus           | 终极统治  | 君臨天下  | 君临天下  | セベクの怒り       |
+
+
+### Rengar
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Unseen Predator    | 无形掠食者 | 潛行怒獅  | 潜行怒狮  | 見えざる襲撃者 |
+| RengarQ | Savagery           | 残忍无情  | 兇殘打擊  | 凶残打击  | 逆上      |
+| RengarW | Battle Roar        | 战争咆哮  | 怒獅戰吼  | 怒狮战吼  | 狩りの雄叫び  |
+| RengarE | Bola Strike        | 套索打击  | 狩獵拋繩  | 狩猎抛绳  | 鉄球の投げ縄  |
+| RengarR | Thrill of the Hunt | 狩猎律动  | 血性獵殺  | 血性猎杀  | 狩猟本能    |
+
+
+### Riven
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive             | Runic Blade        | 符文之刃  | 符文破刃  | 符文破刃  | ルーンブレード |
+| RivenTriCleave      | Broken Wings       | 折翼之舞  | 斷罪之翼  | 断罪之翼  | 折れた翼    |
+| RivenMartyr         | Ki Burst           | 震魂怒吼  | 符文衝擊  | 符文冲击  | 気功破     |
+| RivenFeint          | Valor              | 勇往直前  | 勇者無敵  | 勇者无敌  | 勇躍      |
+| RivenFengShuiEngine | Blade of the Exile | 放逐之锋  | 放逐之刃  | 放逐之刃  | 追放者の剣   |
+
+
+### Rumble
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive            | Junkyard Titan  | 机械重组  | 泰坦熱能  | 泰坦热能  | ポンコツタイタン   |
+| RumbleFlameThrower | Flamespitter    | 纵火盛宴  | 火焰噴射器 | 火焰喷射器 | スピットファイア   |
+| RumbleShield       | Scrap Shield    | 破碎护盾  | 鐵屑電磁盾 | 铁屑电磁盾 | ジャンクシールド   |
+| RumbleGrenade      | Electro Harpoon | 电子鱼叉  | 高壓電魚叉 | 高压电鱼叉 | エレクトロハープーン |
+| RumbleCarpetBomb   | The Equalizer   | 恒温灼烧  | 等離子飛彈 | 等离子飞弹 | イコライザー     |
+
+
+### Ryze
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive      | Arcane Mastery | 奥术专精  | 奧術專精  | 奥术专精  | 古代の呪術    |
+| RyzeQWrapper | Overload       | 超负荷   | 超負荷   | 超负荷   | オーバーロード  |
+| RyzeW        | Rune Prison    | 符文禁锢  | 符文禁錮  | 符文禁锢  | ルーンプリズン  |
+| RyzeE        | Spell Flux     | 法术涌动  | 法術湧動  | 法术涌动  | スペルフラックス |
+| RyzeR        | Realm Warp     | 曲境折跃  | 扭轉之境  | 扭转之境  | ポータルワープ  |
