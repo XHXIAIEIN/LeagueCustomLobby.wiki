@@ -24,7 +24,7 @@ languages = ['en_US', 'zh_CN', 'zh_TW','zh_MY', 'ja_JP']
 champion_list = fetch_data(f"http://ddragon.leagueoflegends.com/cdn/{version}/data/en_US/champion.json")
 spells_list = []
 
-for x in range(2):
+for x in range(5):
     spells_list = []
     champion = [e for e in champion_list['data']][x]
     
@@ -44,9 +44,9 @@ for x in range(2):
     
     result.append(spells_list)
 
-filename = f"D:\\WindowsTemp\\USER\\XHXIAIEIN\\Desktop\\spells.txt"
-with open(filename, 'w') as f:
-    json.dump(result, f)
+    filename = f"D:\\{champion}.txt"
+    with open(filename, 'w') as f:
+        json.dump(spells_list, f)
 ```
   
   
