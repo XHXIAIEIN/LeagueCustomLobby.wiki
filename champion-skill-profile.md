@@ -1463,3 +1463,279 @@ for x in range(5):
 | TwitchExpunge       | Contaminate    | 毒性爆发  | 毒性爆發      | 毒性爆发      | ボーン！     |
 | TwitchFullAutomatic | Spray and Pray | 火力全开  | 噴射，然後祈禱吧！ | 喷射，然后祈祷吧！ | ヒャッハー！   |
 
+
+### Udyr
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive           | Monkey's Agility | 灵猴敏捷  | 靈猴敏捷  | 灵猴敏捷  | 猩々の型  |
+| UdyrTigerStance   | Tiger Stance     | 猛虎姿态  | 猛虎姿態  | 猛虎姿态  | 猛虎の型  |
+| UdyrTurtleStance  | Turtle Stance    | 灵龟姿态  | 靈龜姿態  | 灵龟姿态  | 亀の型   |
+| UdyrBearStance    | Bear Stance      | 巨熊姿态  | 巨熊姿態  | 巨熊姿态  | 熊の型   |
+| UdyrPhoenixStance | Phoenix Stance   | 火凤姿态  | 火鳳姿態  | 火凤姿态  | 不死鳥の型 |
+
+
+### Urgot
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Echoing Flames    | 回响烈焰    | 振盪火砲  | 振荡火炮  | エコーフレイム  |
+| UrgotQ  | Corrosive Charge  | 腐蚀电荷    | 酸性榴彈  | 酸性榴弹  | コラプトシェル  |
+| UrgotW  | Purge             | 净除      | 殺戮射擊  | 杀戮射击  | パージ      |
+| UrgotE  | Disdain           | 鄙弃      | 恐怖襲擊  | 恐怖袭击  | ディスデイン   |
+| UrgotR  | Fear Beyond Death | 超越死亡的恐惧 | 索命虐殺  | 索命虐杀  | デスグラインダー |
+
+
+### Varus
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Living Vengeance    | 复仇之欲  | 復仇怒火  | 复仇怒火  | 復讐の化身 |
+| VarusQ  | Piercing Arrow      | 穿刺之箭  | 破甲箭   | 破甲箭   | 乾坤一擲  |
+| VarusW  | Blighted Quiver     | 枯萎箭袋  | 荒蕪箭袋  | 荒芜箭袋  | 枯死の矢筒 |
+| VarusE  | Hail of Arrows      | 恶灵箭雨  | 腐敗箭雨  | 腐败箭雨  | 滅びの矢雨 |
+| VarusR  | Chain of Corruption | 腐败锁链  | 墮落連鎖  | 堕落连锁  | 穢れの連鎖 |
+
+
+### Vayne
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive            | Night Hunter | 暗夜猎手  | 夜之狩獵  | 夜之狩猎  | ナイトハンター  |
+| VayneTumble        | Tumble       | 闪避突袭  | 翻滾瞄準  | 翻滚瞄准  | タンブル     |
+| VayneSilveredBolts | Silver Bolts | 圣银弩箭  | 神聖銀箭  | 神圣银箭  | シルバーボルト  |
+| VayneCondemn       | Condemn      | 恶魔审判  | 重型弩箭  | 重型弩箭  | パニッシュメント |
+| VayneInquisition   | Final Hour   | 终极时刻  | 死亡通緝  | 死亡通缉  | ファイナルアワー |
+
+
+### Veigar
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive             | Phenomenal Evil Power | 超凡邪力  | 極度邪惡能量 | 极度邪恶能量 | 偉大なる悪の力    |
+| VeigarBalefulStrike | Baleful Strike        | 黑暗祭祀  | 黑暗祭祀   | 黑暗祭祀   | イーヴィルストライク |
+| VeigarDarkMatter    | Dark Matter           | 黑暗物质  | 黑暗物質   | 黑暗物质   | ダークマター     |
+| VeigarEventHorizon  | Event Horizon         | 扭曲空间  | 扭曲空間   | 扭曲空间   | イベントホライズン  |
+| VeigarR             | Primordial Burst      | 能量爆裂  | 能量爆裂   | 能量爆裂   | メテオバースト    |
+
+
+### Velkoz
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Organic Deconstruction       | 有机体解构    | 結構毀滅  | 结构毁灭  | 有機分解    |
+| VelkozQ | Plasma Fission               | 等离子裂变    | 分裂電漿  | 分裂电浆  | 電離炸裂弾   |
+| VelkozW | Void Rift                    | 虚空裂隙     | 虛空裂痕  | 虚空裂痕  | ヴォイドの裂谷 |
+| VelkozE | Tectonic Disruption          | 构造分解     | 反物質瓦解 | 反物质瓦解 | 地殻砕裂    |
+| VelkozR | Life Form Disintegration Ray | 生命形态瓦解射线 | 生化射線  | 生化射线  | 生体破壊光線  |
+
+
+### Vi
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Blast Shield        | 爆裂护盾   | 爆破武裝  | 爆破武装  | ケンカの作法       |
+| ViQ     | Vault Breaker       | 强能冲拳   | 蓄能衝擊  | 蓄能冲击  | 真っすぐいってぶっとばす |
+| ViW     | Denting Blows       | 爆弹重拳   | 三重極限  | 三重极限  | メッタ打ち        |
+| ViE     | Excessive Force     | 透体之劲   | 粉碎震波  | 粉碎震波  | おかわりだ        |
+| ViR     | Assault and Battery | 天霸横空烈轰 | 火瀑連擊  | 火瀑连击  | 自慢の拳         |
+
+
+### Viego
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Sovereign's Domination   | 君命已决  | 王權統御   | 王权统御   | 王の支配     |
+| ViegoQ  | Blade of the Ruined King | 破败王剑  | 殞落王者之劍 | 殒落王者之剑 | 滅びの王剣    |
+| ViegoW  | Spectral Maw             | 千载幽咽  | 冥魂之噬   | 冥魂之噬   | 亡霊の嘆き    |
+| ViegoE  | Harrowed Path            | 茫茫焦土  | 幽影之徑   | 幽影之径   | 彷徨える苦悶   |
+| ViegoR  | Heartbreaker             | 痛贯天灵  | 破心者    | 破心者    | ハートブレイカー |
+
+
+### Viktor
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive             | Glorious Evolution | 光荣进化  | 榮光進化     | 荣光进化     | グロリアス エヴォリューション |
+| ViktorPowerTransfer | Siphon Power       | 虹吸能量  | 能量守恆     | 能量守恒     | パワーブラスト         |
+| ViktorGravitonField | Gravity Field      | 重力场   | 萬有引力產生裝置 | 万有引力产生装置 | グラビティフィールド      |
+| ViktorDeathRay      | Death Ray          | 死亡射线  | 死亡射線     | 死亡射线     | デス・レイ           |
+| ViktorChaosStorm    | Chaos Storm        | 混乱风暴  | 渾沌風暴     | 浑沌风暴     | カオスストーム         |
+
+
+### Vladimir
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive              | Crimson Pact   | 血色契约  | 血色契約  | 血色契约  | 真紅の盟約 |
+| VladimirQ            | Transfusion    | 鲜血转换  | 鮮血轉換  | 鲜血转换  | 吸血    |
+| VladimirSanguinePool | Sanguine Pool  | 血红之池  | 血紅之池  | 血红之池  | 紅血の沼  |
+| VladimirE            | Tides of Blood | 血之潮汐  | 血之潮汐  | 血之潮汐  | 血液奔流  |
+| VladimirHemoplague   | Hemoplague     | 血之瘟疫  | 血之瘟疫  | 血之瘟疫  | 呪血の渦  |
+
+
+### Volibear
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive   | The Relentless Storm | 狂雷渐起  | 無情風暴  | 无情风暴  | 無慈悲の嵐  |
+| VolibearQ | Thundering Smash     | 擂首一击  | 雷霆貫擊  | 雷霆贯击  | 稲妻の猛攻  |
+| VolibearW | Frenzied Maul        | 暴怒撕咬  | 狂熊撕咬  | 狂熊撕咬  | 激昂の斬撃  |
+| VolibearE | Sky Splitter         | 霹天雳地  | 蒼穹裂隙  | 苍穹裂隙  | 天破の一撃  |
+| VolibearR | Stormbringer         | 天声震落  | 風暴使者  | 风暴使者  | 嵐を起こす者 |
+
+
+### Warwick
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive  | Eternal Hunger    | 血之饥渴  | 永恆飢渴  | 永恒饥渴  | 永遠の渇き |
+| WarwickQ | Jaws of the Beast | 野兽之口  | 猛獸狂顎  | 猛兽狂颚  | 野獣の牙  |
+| WarwickW | Blood Hunt        | 鲜血追猎  | 血跡獵蹤  | 血迹猎踪  | 血の追跡  |
+| WarwickE | Primal Howl       | 远祖嗥叫  | 本能怒嚎  | 本能怒嚎  | 怒りの咆哮 |
+| WarwickR | Infinite Duress   | 无尽束缚  | 無盡束縛  | 无尽束缚  | 絶狼牙連撃 |
+
+
+### Xayah
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Clean Cuts     | 锐切    | 一翦兩斷  | 一翦两断  | クリーンカット   |
+| XayahQ  | Double Daggers | 双刃    | 赤落連匕  | 赤落连匕  | ダブルダガー    |
+| XayahW  | Deadly Plumage | 致死羽衣  | 奪命疾翼  | 夺命疾翼  | デッドリープルーム |
+| XayahE  | Bladecaller    | 倒钩    | 漫天血刃  | 漫天血刃  | ブレードコーラー  |
+| XayahR  | Featherstorm   | 暴风羽刃  | 驟羽暴風  | 骤羽暴风  | フェザーストーム  |
+
+
+### Xerath
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive                   | Mana Surge         | 法力澎湃  | 秘術強襲  | 秘术强袭  | マナサージ      |
+| XerathArcanopulseChargeUp | Arcanopulse        | 奥能脉冲  | 秘術脈衝  | 秘术脉冲  | アルカノパルス    |
+| XerathArcaneBarrage2      | Eye of Destruction | 毁灭之眼  | 毀滅之眼  | 毁灭之眼  | デストラクションアイ |
+| XerathMageSpear           | Shocking Orb       | 冲击法球  | 幻魔打擊  | 幻魔打击  | ショックオーブ    |
+| XerathLocusOfPower2       | Rite of the Arcane | 奥术仪式  | 魔導祭典  | 魔导祭典  | アーケーンライト   |
+
+
+### XinZhao
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive  | Determination          | 果决    | 鬥戰決心  | 斗战决心  | 不退転   |
+| XinZhaoQ | Three Talon Strike     | 三重爪击  | 三重爪擊  | 三重爪击  | 三槍撃   |
+| XinZhaoW | Wind Becomes Lightning | 风斩电刺  | 風雷迅馳  | 风雷迅驰  | 風成雷鳴  |
+| XinZhaoE | Audacious Charge       | 无畏冲锋  | 一騎當先  | 一骑当先  | 兵貴神速  |
+| XinZhaoR | Crescent Guard         | 新月护卫  | 新月無雙  | 新月无双  | 三日月槍守 |
+
+
+### Yasuo
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive        | Way of the Wanderer | 浪客之道  | 浪人之道  | 浪人之道  | 浪人道   |
+| YasuoQ1Wrapper | Steel Tempest       | 斩钢闪   | 鋼鐵暴雪  | 钢铁暴雪  | 抜刀    |
+| YasuoW         | Wind Wall           | 风之障壁  | 風牆鐵壁  | 风墙铁壁  | 風殺の壁  |
+| YasuoE         | Sweeping Blade      | 踏前斩   | 刃敵千軍  | 刃敌千军  | 風薙ぎ   |
+| YasuoR         | Last Breath         | 狂风绝息斩 | 奪命氣息  | 夺命气息  | 鬼哭啾々  |
+
+
+### Yone
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Way of the Hunter | 狩人之道  | 獵人之道          | 猎人之道          | 狩鬼道   |
+| YoneQ   | Mortal Steel      | 错玉切   | 鋼鐵凡志          | 钢铁凡志          | 斬命刀   |
+| YoneW   | Spirit Cleave     | 凛神斩   | 滅魂斬           | 灭魂斩           | 霊断刀   |
+| YoneE   | Soul Unbound      | 破障之锋  | 釋魂之刃          | 释魂之刃          | 縛魂の解放 |
+| YoneR   | Fate Sealed       | 封尘绝念斩 | 二刀流奧義 ─ 封‧命‧斬 | 二刀流奥义 ─ 封‧命‧斩 | 冥封一閃  |
+
+
+### Yorick
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Shepherd of Souls   | 牧魂人   | 亡魂牧人  | 亡魂牧人  | 魂の導き手 |
+| YorickQ | Last Rites          | 临终仪式  | 臨終葬儀  | 临终葬仪  | 葬送    |
+| YorickW | Dark Procession     | 暗灵缠身  | 黯影屍陣  | 黯影尸阵  | 屍の列   |
+| YorickE | Mourning Mist       | 哀伤之雾  | 悲鳴瘴霧  | 悲鸣瘴雾  | 悲嘆の霧  |
+| YorickR | Eulogy of the Isles | 海屿悼词  | 荒島輓歌  | 荒岛挽歌  | 嘆きの墓標 |
+
+
+### Yuumi
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Bop 'n' Block       | 连打带挡  | 境界之護  | 境界之护  | たたいてまもって   |
+| YuumiQ  | Prowling Projectile | 摸鱼飞弹  | 奇幻圖騰  | 奇幻图腾  | きまぐれミサイル   |
+| YuumiW  | You and Me!         | 悠米出动！ | 飛撲抱抱！ | 飞扑抱抱！ | ユー＆ミー！     |
+| YuumiE  | Zoomies             | 旺盛精力  | 蹦蹦衝刺  | 蹦蹦冲刺  | バビューン！     |
+| YuumiR  | Final Chapter       | 魔典终章  | 最終篇章  | 最终篇章  | ファイナルチャプター |
+
+
+### Zac
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Cell Division      | 细胞分裂  | 組織分裂  | 组织分裂  | はぐれスライム   |
+| ZacQ    | Stretching Strikes | 延伸打击  | 橡膠飛拳  | 橡胶飞拳  | スライムパンチ   |
+| ZacW    | Unstable Matter    | 不稳定物质 | 自體爆破  | 自体爆破  | スライムクラッシュ |
+| ZacE    | Elastic Slingshot  | 橡筋弹弓  | 必殺黏星  | 必杀黏星  | ブッ飛びスライム  |
+| ZacR    | Let's Bounce!      | 动感弹球  | 活蹦亂跳！ | 活蹦乱跳！ | レッツバウンス！  |
+
+
+### Zed
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Contempt for the Weak | 影忍法！灭魂劫   | 強者特權  | 强者特权  | 弱者必衰  |
+| ZedQ    | Razor Shuriken        | 影奥义！诸刃    | 風魔手裡劍 | 风魔手里剑 | 風魔手裏剣 |
+| ZedW    | Living Shadow         | 影奥义！分身    | 疾風殘影  | 疾风残影  | 影分身   |
+| ZedE    | Shadow Slash          | 影奥义！鬼斩    | 影斬    | 影斩    | 影薙ぎ   |
+| ZedR    | Death Mark            | 禁奥义！瞬狱影杀阵 | 死亡印記  | 死亡印记  | 死の刻印  |
+
+
+### Ziggs
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Short Fuse           | 一触即发    | 即刻爆發  | 即刻爆发  | ショートヒューズ   |
+| ZiggsQ  | Bouncing Bomb        | 弹跳炸弹    | 彈跳炸彈  | 弹跳炸弹  | バウンドボム     |
+| ZiggsW  | Satchel Charge       | 定点爆破    | 技術性引爆 | 技术性引爆 | エンジニアボム    |
+| ZiggsE  | Hexplosive Minefield | 海克斯爆破雷区 | 海克斯詭雷 | 海克斯诡雷 | ヘクステックマイン  |
+| ZiggsR  | Mega Inferno Bomb    | 科学的地狱火炮 | 煉獄炸彈  | 炼狱炸弹  | メガインフェルノボム |
+
+
+### Zilean
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive     | Time In A Bottle | 瓶中时光  | 時光之瓶  | 时光之瓶  | タイムインボトル |
+| ZileanQ     | Time Bomb        | 定时炸弹  | 定時炸彈  | 定时炸弹  | タイムボム    |
+| ZileanW     | Rewind           | 穿梭未来  | 時光回溯  | 时光回溯  | リワインド    |
+| TimeWarp    | Time Warp        | 时光发条  | 時間扭曲  | 时间扭曲  | タイムワープ   |
+| ChronoShift | Chronoshift      | 时光倒流  | 時光倒流  | 时光倒流  | クロノシフト   |
+
+
+### Zoe
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | More Sparkles!        | 烟火四射！ | 閃耀星火  | 闪耀星火  | スパークル！   |
+| ZoeQ    | Paddle Star!          | 飞星乱入！ | 星迴百轉  | 星回百转  | パドルスター   |
+| ZoeW    | Spell Thief           | 窃法巧手  | 法術竊盜  | 法术窃盗  | スペルシーフ   |
+| ZoeE    | Sleepy Trouble Bubble | 催眠气泡  | 沉睡夢域  | 沉睡梦域  | スリープバブル  |
+| ZoeR    | Portal Jump           | 折返跃迁  | 星界躍動  | 星界跃动  | ポータルジャンプ |
+
+
+### Zyra
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Garden of Thorns | 荆棘花园  | 荊棘花園  | 荆棘女王  | 茨の楽園   |
+| ZyraQ   | Deadly Spines    | 致命棘刺  | 致死棘刺  | 致死棘刺  | 死華の棘   |
+| ZyraW   | Rampant Growth   | 狂野生长  | 狂暴蔓延  | 狂暴蔓延  | 狂い咲き   |
+| ZyraE   | Grasping Roots   | 缠绕之根  | 索命棘蔓  | 索命棘蔓  | 捕縛の根   |
+| ZyraR   | Stranglethorns   | 绞杀之藤  | 致命綻放  | 致命绽放  | 茨のゆりかご |
+
+  
