@@ -4,28 +4,19 @@
 from urllib import request
 import json
 
-version = '11.9.1'
-languages = 'zh_CN'
-url = f"http://ddragon.leagueoflegends.com/cdn/{version}/data/{languages}/champion.json"
-
-print(url)
-
 def fetch_data(url): 
     with request.urlopen(request.Request(url)) as f: return json.loads(f.read().decode('utf-8'))
 
-champion_data = fetch_data(url)
-champion_list = [ e for e in champion_data['data']]
+version = '11.9.1'
+languages = ['zh_CN', 'zh_TW', 'en_US']
 
-champion = champion_list[0]
-data = fetch_data(f"http://ddragon.leagueoflegends.com/cdn/{version}/data/{languages}/champion/{champion}.json")
+champion_list = fetch_data(f"http://ddragon.leagueoflegends.com/cdn/{version}/data/en_US/champion.json")
 
-result= [{ 
-    'id': spells['id'], 
-    'name': spells['name'], 
-    'description': spells['description'], 
-    } for spells in data['data'][champion]['spells']]
-
-print(result)
+for lang in languages:
+    champion = [e for e in champion_list['data']][0]
+    champion_data = fetch_data(f"http://ddragon.leagueoflegends.com/cdn/{version}/data/{lang}/champion/{champion}.json")
+    result = [{ 'id': spells['id'], 'name': spells['name'] } for spells in champion_data['data'][champion]['spells']]
+    print(result)
 
 # filename = f"D:\\champion_{languages}_{champion}.txt"
 # with open(filename, 'w') as f:
