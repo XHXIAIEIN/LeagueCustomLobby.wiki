@@ -715,3 +715,179 @@ for x in range(5):
 | KogMawVoidOoze         | Void Ooze          | 虚空淤泥      | 虛空淤泥      | 虚空淤泥      | ヴォイド分泌液 |
 | KogMawLivingArtillery  | Living Artillery   | 活体大炮      | 生化巨炮      | 生化巨炮      | 生体空撃砲   |
 
+
+### Leblanc
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive  | Mirror Image    | 镜花水月  | 鏡像    | 镜像    | 鏡像       |
+| LeblancQ | Sigil of Malice | 恶意魔印  | 惡意印記  | 恶意印记  | シジルマリス   |
+| LeblancW | Distortion      | 魔影迷踪  | 移行瞬影  | 移行瞬影  | ディストーション |
+| LeblancE | Ethereal Chains | 幻影锁链  | 幻影鎖鍊  | 幻影锁链  | エーテルチェイン |
+| LeblancR | Mimic           | 故技重施  | 模仿    | 模仿    | 再演       |
+
+
+### LeeSin
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive        | Flurry                         | 疾风骤雨     | 亂舞          | 乱舞          | 練気        |
+| BlindMonkQOne  | Sonic Wave / Resonating Strike | 天音波/回音击  | 虎嘯龍吟 ／ 震驚百里 | 虎啸龙吟 ／ 震惊百里 | 響掌/共鳴撃    |
+| BlindMonkWOne  | Safeguard / Iron Will          | 金钟罩/铁布衫  | 鐵璧金身 ／ 易筋洗髓 | 铁璧金身 ／ 易筋洗髓 | 守りの型/鉄の意志 |
+| BlindMonkEOne  | Tempest / Cripple              | 天雷破/摧筋断骨 | 狂風暴雨 ／ 分筋錯骨 | 狂风暴雨 ／ 分筋错骨 | 破風/縛脚     |
+| BlindMonkRKick | Dragon's Rage                  | 猛龙摆尾     | 神龍擺尾        | 神龙摆尾        | 龍の怒り      |
+
+
+### Leona
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive               | Sunlight           | 日光    | 烈陽之力  | 烈阳之力  | サンライト          |
+| LeonaShieldOfDaybreak | Shield of Daybreak | 破晓之盾  | 拂曉盾擊  | 拂晓盾击  | シールド・オブ・デイブレイク |
+| LeonaSolarBarrier     | Eclipse            | 日蚀    | 日蝕    | 日蚀    | エクリプス          |
+| LeonaZenithBlade      | Zenith Blade       | 天顶之刃  | 太陽聖劍  | 太阳圣剑  | ゼニスブレード        |
+| LeonaSolarFlare       | Solar Flare        | 日炎耀斑  | 日輪聖芒  | 日轮圣芒  | ソーラーフレア        |
+
+
+### Lillia
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Dream-Laden Bough | 梦满枝   | 夢沉枝枒  | 梦沉枝枒  | 夢を集める大枝   |
+| LilliaQ | Blooming Blows    | 飞花挞   | 盛綻之舞  | 盛绽之舞  | 花開く風      |
+| LilliaW | Watch Out! Eep!   | 惊惶木   | 拽柯之擊  | 拽柯之击  | ひゃっ、あぶない！ |
+| LilliaE | Swirlseed         | 流涡种   | 飛旋種籽  | 飞旋种籽  | コロコロの種    |
+| LilliaR | Lilting Lullaby   | 夜阑谣   | 柔沉夢謠  | 柔沉梦谣  | 夢見の子守唄    |
+
+
+### Lissandra
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive    | Iceborn Subjugation | 冰脉驱役  | 寒霜霸權  | 寒霜霸权  | アイスボーンへの服従  |
+| LissandraQ | Ice Shard           | 寒冰碎片  | 幽影碎冰  | 幽影碎冰  | アイスシャード     |
+| LissandraW | Ring of Frost       | 冰霜之环  | 暴雪結界  | 暴雪结界  | リング・オブ・フロスト |
+| LissandraE | Glacial Path        | 冰川之径  | 急速冰刺  | 急速冰刺  | グラシアルパス     |
+| LissandraR | Frozen Tomb         | 冰封陵墓  | 永凍墳地  | 永冻坟地  | フローズングレイブ   |
+
+
+### Lucian
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Lightslinger       | 圣光银弹  | 光之獵手  | 光之猎手  | 二挺拳銃      |
+| LucianQ | Piercing Light     | 透体圣光  | 鋒芒貫穿  | 锋芒贯穿  | ピアシングライト  |
+| LucianW | Ardent Blaze       | 热诚烈弹  | 烈炎鐵血  | 烈炎铁血  | アーデントブレイズ |
+| LucianE | Relentless Pursuit | 冷酷追击  | 冷酷進擊  | 冷酷进击  | スライド      |
+| LucianR | The Culling        | 圣枪洗礼  | 赤色屠戮  | 赤色屠戮  | 二挺掃射      |
+
+
+### Lulu
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Pix, Faerie Companion | 皮克斯，仙灵伙伴 | 皮克斯, 守護妖精 | 皮克斯, 守护妖精 | 仲良し妖精ピックス  |
+| LuluQ   | Glitterlance          | 闪耀长枪     | 閃耀雙重奏     | 闪耀双重奏     | ぴかぴかビーム    |
+| LuluW   | Whimsy                | 奇思妙想     | 幻想曲       | 幻想曲       | イタズラ       |
+| LuluE   | Help, Pix!            | 帮忙，皮克斯！  | 帥啊小皮！     | 帅啊小皮！     | ピックス、おねがい！ |
+| LuluR   | Wild Growth           | 狂野生长     | 究極鍊化      | 究极炼化      | おおきくなぁれ！   |
+
+
+### Lux
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive             | Illumination       | 光芒四射  | 光芒四射  | 光芒四射  | イルミネーション  |
+| LuxLightBinding     | Light Binding      | 光之束缚  | 光明束縛  | 光明束缚  | ライトバインド   |
+| LuxPrismaticWave    | Prismatic Barrier  | 曲光屏障  | 稜光障壁  | 棱光障壁  | プリズムバリア   |
+| LuxLightStrikeKugel | Lucent Singularity | 透光奇点  | 光明異點  | 光明异点  | シンギュラリティ  |
+| LuxMaliceCannon     | Final Spark        | 终极闪光  | 終極閃光  | 终极闪光  | ファイナルスパーク |
+
+
+### Malphite
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive      | Granite Shield    | 花岗岩护盾 | 花崗岩護盾 | 花岗岩护盾 | グラナイトシールド     |
+| SeismicShard | Seismic Shard     | 地震碎片  | 地震碎片  | 地震碎片  | サイズミックシャード    |
+| Obduracy     | Thunderclap       | 雷霆拍击  | 震雷之擊  | 震雷之击  | サンダークラップ      |
+| Landslide    | Ground Slam       | 大地震颤  | 大地震顫  | 大地震颤  | グラウンドスラム      |
+| UFSlash      | Unstoppable Force | 势不可挡  | 勢不可擋  | 势不可挡  | アンストッパブル・フォース |
+
+
+### Malzahar
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive   | Void Shift       | 虚空穿越  | 虛空象限   | 虚空象限  | ヴォイドシフト  |
+| MalzaharQ | Call of the Void | 虚空召唤  | 虛空召喚   | 虚空召唤  | ヴォイドコール  |
+| MalzaharW | Void Swarm       | 虚空虫群  | 召喚虛靈   | 召唤虚灵  | ヴォイドスワーム |
+| MalzaharE | Malefic Visions  | 煞星幻象  | 煞星幻象   | 煞星幻象  | 虚性侵蝕     |
+| MalzaharR | Nether Grasp     | 冥府之握  | 冥府之握   | 冥府之握  | ネザーグラスプ  |
+
+
+### Maokai
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Sap Magic       | 吸元秘术  | 魔法樹液  | 魔法树液  | 魔樹液   |
+| MaokaiQ | Bramble Smash   | 荆棘重击  | 荊棘摧殘  | 荆棘摧残  | 茨打ち   |
+| MaokaiW | Twisted Advance | 扭曲突刺  | 飛葉遁影  | 飞叶遁影  | 樹人の進撃 |
+| MaokaiE | Sapling Toss    | 树苗投掷  | 扭曲樹精  | 扭曲树精  | 苗木投げ  |
+| MaokaiR | Nature's Grasp  | 自然之握  | 詭林之握  | 诡林之握  | 大地の捕縛 |
+
+
+### MasterYi
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive     | Double Strike | 双重打击  | 雙重打擊  | 双重打击  | ダブルストライク  |
+| AlphaStrike | Alpha Strike  | 阿尔法突袭 | 先聲奪人  | 先声夺人  | アルファストライク |
+| Meditate    | Meditate      | 冥想    | 冥想    | 冥想    | 明鏡止水      |
+| WujuStyle   | Wuju Style    | 无极剑道  | 無極劍道  | 无极剑道  | ウージュースタイル |
+| Highlander  | Highlander    | 高原血统  | 高原血統  | 高原血统  | ハイランダー    |
+
+
+### MissFortune
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive                   | Love Tap     | 厄运的眷顾 | 愛的拍拍  | 爱的拍拍  | ラブタップ     |
+| MissFortuneRicochetShot   | Double Up    | 一箭双雕  | 彈射    | 弹射    | ダブルアップ    |
+| MissFortuneViciousStrikes | Strut        | 大步流星  | 趾高氣揚  | 趾高气扬  | ストラット     |
+| MissFortuneScattershot    | Make It Rain | 枪林弹雨  | 槍林彈雨  | 枪林弹雨  | レイニングバレット |
+| MissFortuneBulletTime     | Bullet Time  | 弹幕时间  | 彈幕    | 弹幕    | バレットタイム   |
+
+
+### MonkeyKing
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive                | Stone Skin        | 金刚不坏  | 仙山石猴  | 仙山石猴  | 岩の皮膚  |
+| MonkeyKingDoubleAttack | Crushing Blow     | 粉碎打击  | 定海神兵  | 定海神兵  | 強棒打   |
+| MonkeyKingDecoy        | Warrior Trickster | 真假猴王  | 分身術   | 分身术   | 戦士の幻惑 |
+| MonkeyKingNimbus       | Nimbus Strike     | 腾云突击  | 筋斗突擊  | 筋斗突击  | 乱像猿技  |
+| MonkeyKingSpinToWin    | Cyclone           | 大闹天宫  | 無極風暴  | 无极风暴  | 旋風猿舞  |
+
+
+### Mordekaiser
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive      | Darkness Rise  | 黑暗起兮  | 暗崛    | 暗崛    | 無窮の闇  |
+| MordekaiserQ | Obliterate     | 破灭之锤  | 泯殺    | 泯杀    | 滅魂の一撃 |
+| MordekaiserW | Indestructible | 不坏之身  | 不滅之軀  | 不灭之躯  | 不滅の鎧  |
+| MordekaiserE | Death's Grasp  | 断魂一扼  | 死之爪   | 死之爪   | 死の呪縛  |
+| MordekaiserR | Realm of Death | 轮回绝境  | 死亡領域  | 死亡领域  | 死の国   |
+
+
+### Morgana
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive  | Soul Siphon      | 灵魂吸取  | 靈魂虹吸  | 灵魂虹吸  | ソウルサイフォン |
+| MorganaQ | Dark Binding     | 暗之禁锢  | 暗影禁錮  | 暗影禁锢  | ダークバインド  |
+| MorganaW | Tormented Shadow | 折磨之影  | 痛苦腐蝕  | 痛苦腐蚀  | 苦悶の影     |
+| MorganaE | Black Shield     | 黑暗之盾  | 黑暗之盾  | 黑暗之盾  | ブラックシールド |
+| MorganaR | Soul Shackles    | 灵魂镣铐  | 靈魂枷鎖  | 灵魂枷锁  | 魂の足枷     |
+
