@@ -33,8 +33,9 @@ print(result)
 ```
 
 ### Aatrox 
+
 | id      | zh_CN    | zh_TW    | en_US            |  
-| ------- | -------- | -------- | ---------------- |  
+| :------ | :------- | :------- | :--------------- |  
 | AatroxQ | 暗裔利刃 | 冥血邪劍 | The Darkin Blade |  
 | AatroxW | 恶火束链 | 冥府血鏈 | Infernal Chains  |  
 | AatroxE | 暗影冲决 | 冥影衝鋒 | Umbral Dash      |  
