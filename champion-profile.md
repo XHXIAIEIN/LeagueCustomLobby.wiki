@@ -54,7 +54,6 @@ print( [{
     'id': data['data'][champion]['id'], 
     'name': data['data'][champion]['name'], 
     'title': data['data'][champion]['title'], 
-    'blurb': data['data'][champion]['blurb'], 
     } for champion in data['data']] )
 ```
 
