@@ -29,8 +29,6 @@ for x in range(5):
             if len(spells_list) <= len(spells_data['spells']): 
                 spells_list.append({"id": spells_data['spells'][i]['id']}) 
             spells_list[i+1][f"{lang}"] = spells_data['spells'][i]['name']
-    
-    result.append(spells_list)
 
     filename = f"D:\\{champion}.txt"
     with open(filename, 'w') as f:
