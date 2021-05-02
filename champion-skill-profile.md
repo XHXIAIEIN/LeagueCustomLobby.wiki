@@ -43,3 +43,11 @@ print(spells_list)
 | AhriFoxFire        | 妖异狐火 |  魅火   | Fox-Fire         |
 | AhriSeduce         | 魅惑妖术 |  傾城   | Charm            |
 | AhriTumble         | 灵魄突袭 |  飛仙   | Spirit Rush      |
+
+### Akali
+| id     | zh_CN                 | zh_TW      | en_US             |
+|:-------|:----------------------|:-----------|:------------------|
+| AkaliQ | 我流奥义！寒影         | 落擲苦無   | Five Point Strike |
+| AkaliW | 我流奥义！霞阵         | 暮光朦影   | Twilight Shroud   |
+| AkaliE | 我流奥义！隼舞         | 離群手裡劍 | Shuriken Flip     |
+| AkaliR | 我流秘奥义！表里杀缭乱 | 無瑕追擊   | Perfect Execution |
