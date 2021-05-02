@@ -29,8 +29,9 @@ for x in range(5):
             if len(spells_list) <= len(spells_data['spells']): 
                 spells_list.append({"id": spells_data['spells'][i]['id']}) 
             spells_list[i+1][f"{lang}"] = spells_data['spells'][i]['name']
-
-    filename = f"D:\\{champion}.txt"
+     
+    # 其实我是放在自己的文件夹里 建议自己改个路径
+    filename = f"D:\\{champion}.txt" 
     with open(filename, 'w') as f:
         json.dump(spells_list, f)
 ```
