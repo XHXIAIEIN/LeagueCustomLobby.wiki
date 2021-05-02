@@ -285,3 +285,433 @@ for x in range(5):
 | DravenFury       | Blood Rush       | 血性冲刺  | 好戲上場  | 好戏上场  | 血の疼き         |
 | DravenDoubleShot | Stand Aside      | 开道利斧  | 給我閃！  | 给我闪！  | 薙ぎ払い         |
 | DravenRCast      | Whirling Death   | 冷血追命  | 迴轉死神  | 回转死神  | 死の車輪         |
+
+
+### DrMundo
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive                    | Adrenaline Rush  | 肾上腺激素 | 腎上腺素  | 肾上腺素  | アドレナリンラッシュ |
+| InfectedCleaverMissileCast | Infected Cleaver | 病毒屠刀  | 病毒屠刀  | 病毒屠刀  | ホウチョウ      |
+| BurningAgony               | Burning Agony    | 痛苦燃烧  | 痛苦燃燒  | 痛苦燃烧  | バーニングペイン   |
+| Masochism                  | Masochism        | 潜能激发  | 潛能激發  | 潜能激发  | マゾヒズム      |
+| Sadism                     | Sadism           | 背水一战  | 背水一戰  | 背水一战  | サディズム      |
+
+
+### Ekko
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Z-Drive Resonance    | Z型驱动共振 | 共振驅動-Z | 共振驱动 Z | ゼロ・ドライブ  |
+| EkkoQ   | Timewinder           | 时间卷曲器  | 時光樞紐   | 时光枢纽   | タイムワインダー |
+| EkkoW   | Parallel Convergence | 时光交错   | 時空攔截   | 时空拦截   | パラレルトラップ |
+| EkkoE   | Phase Dive           | 相位俯冲   | 相位轉移   | 相位转移   | フェイズダイブ  |
+| EkkoR   | Chronobreak          | 时空断裂   | 計時開始   | 计时开始   | クロノブレイク  |
+
+
+### Elise
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive     | Spider Queen                            | 蜘蛛女皇        | 蜘蛛女王          | 蜘蛛女王          | 蜘蛛の女帝    |
+| EliseHumanQ | Neurotoxin / Venomous Bite              | 神经毒素 / 剧毒之蜇 | 神經毒素 / 毒咬     | 神经毒素 / 毒咬     | 神経毒/毒牙   |
+| EliseHumanW | Volatile Spiderling / Skittering Frenzy | 自爆蜘蛛 / 掠行狂暴 | 爆裂毒蛛 / 掠食者的狂喜 | 爆裂毒蛛 / 掠食者的狂喜 | 子蜘蛛爆弾/猛食 |
+| EliseHumanE | Cocoon / Rappel                         | 结茧 / 盘丝     | 盤纏蛛絲 / 韌絲飛躍   | 盘缠蛛丝 / 韧丝飞跃   | 繭化/蜘蛛の糸  |
+| EliseR      | Spider Form                             | 蜘蛛形态        | 蜘蛛型態          | 蜘蛛型态          | 蜘蛛形態     |
+
+
+### Evelynn
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive  | Demon Shade | 恶魔魅影  | 魔魅之影  | 魔魅之影  | 妖魔の影     |
+| EvelynnQ | Hate Spike  | 憎恨之刺  | 憎恨尖刺  | 憎恨尖刺  | ヘイトスパイク  |
+| EvelynnW | Allure      | 引诱    | 咒慾迷塵  | 咒欲迷尘  | アリュール    |
+| EvelynnE | Whiplash    | 鞭笞    | 奪魂鞭索  | 夺魂鞭索  | ウィップラッシュ |
+| EvelynnR | Last Caress | 最终抚慰  | 殘戮收割  | 残戮收割  | ラストカレス   |
+
+
+### Ezreal
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Rising Spell Force | 咒能高涨  | 咒能高漲  | 咒能高涨  | ライジングスペルフォース |
+| EzrealQ | Mystic Shot        | 秘术射击  | 秘術射擊  | 秘术射击  | ミスティックショット   |
+| EzrealW | Essence Flux       | 精华跃动  | 精華躍動  | 精华跃动  | エッセンスフラックス   |
+| EzrealE | Arcane Shift       | 奥术跃迁  | 奧術躍遷  | 奥术跃迁  | アーケインシフト     |
+| EzrealR | Trueshot Barrage   | 精准弹幕  | 精準彈幕  | 精准弹幕  | トゥルーショットバラージ |
+
+
+### Fiddlesticks
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive       | A Harmless Scarecrow | 巫骇草人  | 無害稻草人 | 无害稻草人 | 無害なカカシ  |
+| FiddleSticksQ | Terrify              | 恐惧    | 恐懼    | 恐惧    | テラー     |
+| FiddleSticksW | Bountiful Harvest    | 五骨丰登  | 豐收之魘  | 丰收之魇  | 豊かな収穫   |
+| FiddleSticksE | Reap                 | 夜割    | 駭懼收割  | 骇惧收割  | 刈り取り    |
+| FiddleSticksR | Crowstorm            | 群鸦风暴  | 群鴉風暴  | 群鸦风暴  | クロウストーム |
+
+
+### Fiora
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Duelist's Dance | 决斗之舞   | 不屈鬥魂  | 不屈斗魂  | デュエリスト・ダンス |
+| FioraQ  | Lunge           | 破空斩    | 移形之體  | 移形之体  | ファント       |
+| FioraW  | Riposte         | 劳伦特心眼刀 | 斗轉之力  | 斗转之力  | リポスト       |
+| FioraE  | Bladework       | 夺命连刺   | 迅雷之技  | 迅雷之技  | ブレードワーク    |
+| FioraR  | Grand Challenge | 无双挑战   | 頂尖對決  | 顶尖对决  | グランドチャレンジ  |
+
+
+### Fizz
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Nimble Fighter      | 伶俐斗士  | 靈巧海族        | 灵巧海族        | シーファイター     |
+| FizzQ   | Urchin Strike       | 淘气打击  | 現撈海膽        | 现捞海胆        | ウニトゲストライク   |
+| FizzW   | Seastone Trident    | 海石三叉戟 | 海神三叉戟       | 海神三叉戟       | シートライデント    |
+| FizzE   | Playful / Trickster | 古灵/精怪 | 愛玩小飛 / 調皮小飛 | 爱玩小飞 / 调皮小飞 | プレイ/トリックスター |
+| FizzR   | Chum the Waters     | 巨鲨强袭  | 海之霸主        | 海之霸主        | フィッシング      |
+
+
+### Galio
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Colossal Smash   | 巨像重击  | 護國意志  | 护国意志  | 巨像の一撃    |
+| GalioQ  | Winds of War     | 战争罡风  | 征戰風暴  | 征战风暴  | 戦の旋風     |
+| GalioW  | Shield of Durand | 杜朗护盾  | 杜蘭德之盾 | 杜兰德之盾 | デュランドの守り |
+| GalioE  | Justice Punch    | 正义冲拳  | 光榮制裁  | 光荣制裁  | 正義の鉄拳    |
+| GalioR  | Hero's Entrance  | 英雄登场  | 英靈之門  | 英灵之门  | 英雄降臨     |
+
+
+### Gangplank
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive           | Trial by Fire  | 烈火审讯  | 烈火審判  | 烈火审判  | 背水の銃剣 |
+| GangplankQWrapper | Parrrley       | 枪火谈判  | 槍火談判  | 枪火谈判  | 偽りの発砲 |
+| GangplankW        | Remove Scurvy  | 坏血病疗法 | 壞血症療法 | 坏血症疗法 | 壊血病治癒 |
+| GangplankE        | Powder Keg     | 火药桶   | 火藥桶   | 火药桶   | 火薬樽   |
+| GangplankR        | Cannon Barrage | 加农炮幕  | 加農炮幕  | 加农炮幕  | 一斉砲撃  |
+
+
+### Garen
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Perseverance     | 坚韧     | 堅韌     | 坚韧     | タフガイ     |
+| GarenQ  | Decisive Strike  | 致命打击   | 致命打擊   | 致命打击   | 断固たる一撃   |
+| GarenW  | Courage          | 勇气     | 勇氣     | 勇气     | 勇気の護り    |
+| GarenE  | Judgment         | 审判     | 審判     | 审判     | ジャッジメント  |
+| GarenR  | Demacian Justice | 德玛西亚正义 | 蒂瑪西亞制裁 | 蒂玛西亚制裁 | デマーシアの正義 |
+
+
+### Gnar
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Rage Gene                      | 狂怒基因         | 狂怒基因       | 狂怒基因       | ぷんすこ        |
+| GnarQ   | Boomerang Throw / Boulder Toss | 投掷回力标 / 投掷顽石 | 骨頭迴力鏢／巨岩拋擲 | 骨头回力镖／巨岩抛掷 | ブーメラン/ぽいっ   |
+| GnarW   | Hyper / Wallop                 | 亢奋 /  痛殴     | 野獸本能／原始衝撞  | 野兽本能／原始冲撞  | ごきげん/こてんぱん  |
+| GnarE   | Hop / Crunch                   | 轻跳 / 猛踏      | 吶兒跳跳／重磅輾壓  | 呐儿跳跳／重磅辗压  | ぴょんぴょん/ドーン！ |
+| GnarR   | GNAR!                          | 呐啊！          | 狂嘯猛擊！      | 狂啸猛击！      | ナー！         |
+
+
+### Gragas
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Happy Hour     | 欢乐时光  | 歡樂時光  | 欢乐时光  | ハッピーアワー  |
+| GragasQ | Barrel Roll    | 滚动酒桶  | 滾動酒桶  | 滚动酒桶  | タル転がし    |
+| GragasW | Drunken Rage   | 醉酒狂暴  | 醉酒狂暴  | 醉酒狂暴  | 飲みすぎ注意   |
+| GragasE | Body Slam      | 肉弹冲击  | 肉彈衝擊  | 肉弹冲击  | ボディスラム   |
+| GragasR | Explosive Cask | 爆破酒桶  | 爆破酒桶  | 爆破酒桶  | ワシの奢りじゃ！ |
+
+
+### Graves
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive            | New Destiny       | 新命运   | 命運    | 命运    | ニュー・デスティニー |
+| GravesQLineSpell   | End of the Line   | 穷途末路  | 人在江湖  | 人在江湖  | エンドライン     |
+| GravesSmokeGrenade | Smoke Screen      | 烟幕弹   | 隻手遮天  | 只手遮天  | スモークスクリーン  |
+| GravesMove         | Quickdraw         | 快速拔枪  | 猛龍過江  | 猛龙过江  | クイックドロー    |
+| GravesChargeShot   | Collateral Damage | 终极爆弹  | 龍爭虎鬥  | 龙争虎斗  | コラテラルダメージ  |
+
+
+### Gwen
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | A Thousand Cuts | 千穿百孔  | 千刀萬剮  | 千刀万剐  | 裁断        |
+| GwenQ   | Snip Snip!      | 快刀剪乱  | 剪剪！   | 剪剪！   | チョキチョキッ！  |
+| GwenW   | Hallowed Mist   | 丝缕缠流  | 聖霧絲縷  | 圣雾丝缕  | 聖なる霧      |
+| GwenE   | Skip 'n Slash   | 断续疾走  | 剪步如飛  | 剪步如飞  | スキップスラッシュ |
+| GwenR   | Needlework      | 引针簇射  | 飛針走線  | 飞针走线  | 針仕事       |
+
+
+### Hecarim
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive           | Warpath              | 征战之路  | 刃馬合一  | 刃马合一  | ウォーパス         |
+| HecarimRapidSlash | Rampage              | 暴走    | 逸騎刃擊  | 逸骑刃击  | ランページ         |
+| HecarimW          | Spirit of Dread      | 恐惧之灵  | 靈魂恐懼  | 灵魂恐惧  | ソウルドレイン       |
+| HecarimRamp       | Devastating Charge   | 毁灭冲锋  | 毀滅衝刺  | 毁灭冲刺  | チャージ          |
+| HecarimUlt        | Onslaught of Shadows | 暗影冲击  | 暗影的逆襲 | 暗影的逆袭 | スペクターズ・オンスロート |
+
+
+### Heimerdinger
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive       | Hextech Affinity            | 海克斯科技亲和     | 海克斯親合性      | 海克斯亲合性      | ヘクステックの親和性   |
+| HeimerdingerQ | H-28 G Evolution Turret     | H-28 G 进化炮台 | H-28 G 進化砲臺 | H-28 G 进化炮台 | H-28G革新砲     |
+| HeimerdingerW | Hextech Micro-Rockets       | 海克斯科技微型导弹   | 高科技微型火箭     | 高科技微型火箭     | ヘクステック小型ロケット |
+| HeimerdingerE | CH-2 Electron Storm Grenade | CH-2电子风暴手雷  | CH-2 暴風手雷   | CH-2 暴风手雷   | CH-2超電磁グレネード |
+| HeimerdingerR | UPGRADE!!!                  | 升级！！！       | 升級！！！       | 升级！！！       | アップグレード！！！   |
+
+
+### Illaoi
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Prophet of an Elder God | 古神先知  | 遠古預言  | 远古预言  | 旧神の預言者 |
+| IllaoiQ | Tentacle Smash          | 触手猛击  | 鞭笞觸手  | 鞭笞触手  | 触手の鉄槌  |
+| IllaoiW | Harsh Lesson            | 严酷训诫  | 嚴酷考驗  | 严酷考验  | 過酷なる教訓 |
+| IllaoiE | Test of Spirit          | 灵魂试炼  | 祖靈之試  | 祖灵之试  | 魂の試練   |
+| IllaoiR | Leap of Faith           | 过界信仰  | 虔信一躍  | 虔信一跃  | 信仰震    |
+
+
+### Irelia
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Ionian Fervor   | 艾欧尼亚热诚 | 愛歐尼亞狂熱 | 爱欧尼亚狂热 | アイオニアの熱情 |
+| IreliaQ | Bladesurge      | 利刃冲击   | 利刃衝擊   | 利刃冲击   | 瞬刃       |
+| IreliaW | Defiant Dance   | 距破之舞   | 不屈秘舞   | 不屈秘舞   | 不屈の舞     |
+| IreliaE | Flawless Duet   | 比翼双刃   | 無瑕重刃   | 无瑕重刃   | 無欠の連舞    |
+| IreliaR | Vanguard's Edge | 先锋之刃   | 護劍化形   | 护剑化形   | 先陣の刃     |
+
+
+### Ivern
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Friend of the Forest | 森林之友  | 森林之友  | 森林之友  | モリノトモダチ |
+| IvernQ  | Rootcaller           | 根深敌固  | 盤根束縛  | 盘根束缚  | ネッコナゲ   |
+| IvernW  | Brushmaker           | 揠苗助攻  | 茂林春生  | 茂林春生  | シゲミヅクリ  |
+| IvernE  | Triggerseed          | 种豆得瓜  | 守護種子  | 守护种子  | タネバクダン  |
+| IvernR  | Daisy!               | 小菊！   | 黛西！   | 黛西！   | デイジー！   |
+
+
+### Janna
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive          | Tailwind         | 顺风而行  | 順風而行  | 顺风而行  | テイルウィンド  |
+| HowlingGale      | Howling Gale     | 飓风呼啸  | 颶風呼嘯  | 飓风呼啸  | ハウリングゲイル |
+| SowTheWind       | Zephyr           | 和风守护  | 和風守護  | 和风守护  | ゼファー     |
+| EyeOfTheStorm    | Eye Of The Storm | 风暴之眼  | 風暴之眼  | 风暴之眼  | ストームブレス  |
+| ReapTheWhirlwind | Monsoon          | 复苏季风  | 復甦季風  | 复苏季风  | モンスーン    |
+
+
+### JarvanIV
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive                  | Martial Cadence   | 战争律动  | 戰爭律動  | 战争律动  | 武魂の律動     |
+| JarvanIVDragonStrike     | Dragon Strike     | 巨龙撞击  | 滅龍一擊  | 灭龙一击  | ドラゴンストライク |
+| JarvanIVGoldenAegis      | Golden Aegis      | 黄金圣盾  | 光盾庇護  | 光盾庇护  | ゴールデンイージス |
+| JarvanIVDemacianStandard | Demacian Standard | 德邦军旗  | 帝國戰旗  | 帝国战旗  | デマーシアの旗印  |
+| JarvanIVCataclysm        | Cataclysm         | 天崩地裂  | 浩劫降臨  | 浩劫降临  | 決戦場       |
+
+
+### Jax
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive              | Relentless Assault  | 无情连打  | 無情突擊  | 无情突击  | アサルトアタック   |
+| JaxLeapStrike        | Leap Strike         | 跳斩    | 跳斬    | 跳斩    | リープストライク   |
+| JaxEmpowerTwo        | Empower             | 蓄力一击  | 蓄力一擊  | 蓄力一击  | パワーバッシュ    |
+| JaxCounterStrike     | Counter Strike      | 反击风暴  | 反擊風暴  | 反击风暴  | カウンターストライク |
+| JaxRelentlessAssault | Grandmaster's Might | 宗师之威  | 武器專精  | 武器专精  | グランドマスター   |
+
+
+### Jayce
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive             | Hextech Capacitor                   | 海克斯科技电容       | 海克斯電容器      | 海克斯电容器      | ヘクステック・コンデンサー         |
+| JayceToTheSkies     | To the Skies! / Shock Blast         | 苍穹之跃 / 电能震荡   | 浩瀚無垠／電磁脈衝   | 浩瀚无垠／电磁脉冲   | スカイバスター/ショックブラスト      |
+| JayceStaticField    | Lightning Field / Hyper Charge      | 闪电领域 / 超能电荷   | 離子領域／超頻導體   | 离子领域／超频导体   | ライトニング/ハイパーチャージ       |
+| JayceThunderingBlow | Thundering Blow / Acceleration Gate | 雷霆一击 / 加速之门   | 風馳電掣／中子加速裝置 | 风驰电掣／中子加速装置 | サンダーブロー/アクセルゲート       |
+| JayceStanceHtG      | Mercury Cannon / Mercury Hammer     | 墨丘利之炮 / 墨丘利之锤 | 水星加農／水星戰鎚   | 水星加农／水星战锤   | マーキュリーキャノン/マーキュリーハンマー |
+
+
+### Jhin
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Whisper          | 低语    | 低語    | 低语    | この銃の名は｢囁き｣   |
+| JhinQ   | Dancing Grenade  | 曼舞手雷  | 狂舞手雷  | 狂舞手雷  | ｢爆ぜ狂う果実｣     |
+| JhinW   | Deadly Flourish  | 致命华彩  | 致命伏筆  | 致命伏笔  | ｢死者への狂奏曲｣    |
+| JhinE   | Captive Audience | 万众倾倒  | 魔幻時刻  | 魔幻时刻  | ｢女神の抱擁｣      |
+| JhinR   | Curtain Call     | 完美谢幕  | 華麗謝幕  | 华丽谢幕  | ｢終演 -フィナーレ-｣ |
+
+
+### Jinx
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Get Excited!             | 罪恶快感     | 狂躁！      | 狂躁！      | 超エキサイティン！     |
+| JinxQ   | Switcheroo!              | 枪炮交响曲！   | 鬼靈精怪！    | 鬼灵精怪！    | スイッチング！       |
+| JinxW   | Zap!                     | 震荡电磁波！   | 咻咻！      | 咻咻！      | シビレーザー！       |
+| JinxE   | Flame Chompers!          | 嚼火者手雷！   | 咬咬手榴彈！   | 咬咬手榴弹！   | パックンチョッパー！    |
+| JinxR   | Super Mega Death Rocket! | 超究极死神飞弹！ | 超威能死亡火箭！ | 超威能死亡火箭！ | スーパーメガデスロケット！ |
+
+
+### Kaisa
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Second Skin     | 体表活肤   | 二階蟲甲   | 二阶虫甲   | ヴォイドスキン  |
+| KaisaQ  | Icathian Rain   | 艾卡西亚暴雨 | 伊卡西亞魔雨 | 伊卡西亚魔雨 | イカシアの雨   |
+| KaisaW  | Void Seeker     | 虚空索敌   | 虛空探索者  | 虚空探索者  | ヴォイドシーカー |
+| KaisaE  | Supercharge     | 极限超载   | 極速充能   | 极速充能   | スーパーチャージ |
+| KaisaR  | Killer Instinct | 猎手本能   | 殺手本能   | 杀手本能   | キラーヴォイド  |
+
+
+### Kalista
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive               | Martial Poise | 武术姿态  | 好戰突進  | 好战突进  | 戦の所作   |
+| KalistaMysticShot     | Pierce        | 穿刺    | 赦罪穿刺  | 赦罪穿刺  | 貫魂の一投  |
+| KalistaW              | Sentinel      | 哨兵    | 憎靈守衛  | 憎灵守卫  | 執念の霊魂  |
+| KalistaExpungeWrapper | Rend          | 撕裂    | 痛苦撕扯  | 痛苦撕扯  | 引き裂く遺恨 |
+| KalistaRx             | Fate's Call   | 命运的召唤 | 命運呼喚  | 命运呼唤  | 宿命の呼び声 |
+
+
+### Karma
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive           | Gathering Fire  | 聚能之炎  | 炎靈融合  | 炎灵融合  | 寄せ火   |
+| KarmaQ            | Inner Flame     | 心灵烈焰  | 輪迴怒火  | 轮回怒火  | 心炎    |
+| KarmaSpiritBind   | Focused Resolve | 坚定不移  | 特化鏈結  | 特化链结  | 魂縛    |
+| KarmaSolKimShield | Inspire         | 鼓舞    | 靈能啟示  | 灵能启示  | 激励    |
+| KarmaMantra       | Mantra          | 梵咒    | 真言符印  | 真言符印  | マントラ  |
+
+
+### Karthus
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive           | Death Defied | 死亡契约  | 無視死亡！ | 无视死亡！ | 怨嗟の叫び |
+| KarthusLayWasteA1 | Lay Waste    | 荒芜    | 荒蕪    | 荒芜    | 根絶やし  |
+| KarthusWallOfPain | Wall of Pain | 痛苦之墙  | 痛苦之牆  | 痛苦之墙  | 嘆きの壁  |
+| KarthusDefile     | Defile       | 亵渎    | 汙染    | 污染    | 冒涜    |
+| KarthusFallenOne  | Requiem      | 安魂曲   | 安魂曲   | 安魂曲   | 鎮魂歌   |
+
+
+### Kassadin
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive     | Void Stone   | 虚空之石  | 虛空之石  | 虚空之石  | ヴォイドストーン |
+| NullLance   | Null Sphere  | 虚无法球  | 虛無法球  | 虚无法球  | ヴォイドスフィア |
+| NetherBlade | Nether Blade | 虚空之刃  | 虛空之刃  | 虚空之刃  | ネザーブレード  |
+| ForcePulse  | Force Pulse  | 能量脉冲  | 能量脈衝  | 能量脉冲  | ヴォイドパルス  |
+| RiftWalk    | Riftwalk     | 虚空行走  | 虛空行走  | 虚空行走  | リフトウォーク  |
+
+
+### Katarina
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive          | Voracity       | 贪婪    | 貪婪    | 贪婪    | 貪欲なる暗殺者  |
+| KatarinaQ        | Bouncing Blade | 弹射之刃  | 彈射利刃  | 弹射利刃  | バウンドナイフ  |
+| KatarinaW        | Preparation    | 伺机待发  | 備戰    | 备战    | プリペレーション |
+| KatarinaEWrapper | Shunpo         | 瞬步    | 瞬步    | 瞬步    | 瞬歩       |
+| KatarinaR        | Death Lotus    | 死亡莲华  | 死亡蓮花  | 死亡莲花  | デスロータス   |
+
+
+### Kayle
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Divine Ascent       | 登神长阶  | 聖域之梯  | 圣域之梯  | 聖なる上昇 |
+| KayleQ  | Radiant Blast       | 耀焰冲击  | 聖光衝擊波 | 圣光冲击波 | 裁きの射光 |
+| KayleW  | Celestial Blessing  | 星界恩典  | 天賜聖典  | 天赐圣典  | 天の祝福  |
+| KayleE  | Starfire Spellblade | 星火符刃  | 星火熾刃  | 星火炽刃  | 星炎の刃  |
+| KayleR  | Divine Judgment     | 圣裁之刻  | 聖劍審判  | 圣剑审判  | 聖なる審判 |
+
+
+### Kayn
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | The Darkin Scythe | 暗裔魔镰  | 冥血罪鐮  | 冥血罪鐮  | 緋眼の大鎌 |
+| KaynQ   | Reaping Slash     | 巨镰横扫  | 獵魂斬   | 猎魂斩   | 飛影斬   |
+| KaynW   | Blade's Reach     | 利刃纵贯  | 散華刃   | 散华刃   | 刃影襲   |
+| KaynE   | Shadow Step       | 掠影步   | 夜叉行   | 夜叉行   | 影抜き   |
+| KaynR   | Umbral Trespass   | 裂舍影   | 伏影滅   | 伏影灭   | 真影侵壊  |
+
+
+### Kennen
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive                    | Mark of the Storm   | 【忍法！雷缚印】  | 風暴印記  | 风暴印记  | 嵐の刻印  |
+| KennenShurikenHurlMissile1 | Thundering Shuriken | 奥义！千鸟     | 雷電手裡劍 | 雷电手里剑 | 雷遁手裏剣 |
+| KennenBringTheLight        | Electrical Surge    | 奥义！电刃     | 電能釋放  | 电能释放  | 稲妻の奔流 |
+| KennenLightningRush        | Lightning Rush      | 奥义！雷铠     | 閃電衝擊  | 闪电冲击  | 疾風迅雷  |
+| KennenShurikenStorm        | Slicing Maelstrom   | 秘奥义！万雷天牢引 | 雷霆風暴  | 雷霆风暴  | 雷撃の大嵐 |
+
+
+### Khazix
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Unseen Threat    | 无形威胁  | 暗影殺機  | 暗影杀机  | 見えざる脅威  |
+| KhazixQ | Taste Their Fear | 品尝恐惧  | 孤獨的恐懼 | 孤独的恐惧 | 甘美なる恐怖  |
+| KhazixW | Void Spike       | 虚空突刺  | 虛空尖刺  | 虚空尖刺  | ヴォイドの刺棘 |
+| KhazixE | Leap             | 跃击    | 掠翅飛躍  | 掠翅飞跃  | リープ     |
+| KhazixR | Void Assault     | 虚空来袭  | 虛空突襲  | 虚空突袭  | 捕食の本能   |
+
+
+### Kindred
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive         | Mark of the Kindred | 千珏之印  | 鏡爪印記  | 镜爪印记  | キンドレッドの刻印 |
+| KindredQ        | Dance of Arrows     | 乱箭之舞  | 舞動箭矢  | 舞动箭矢  | 矢の輪舞      |
+| KindredW        | Wolf's Frenzy       | 狼灵狂热  | 魔狼狂熱  | 魔狼狂热  | 狼の激昂      |
+| KindredEWrapper | Mounting Dread      | 横生惧意  | 恐懼蔓延  | 恐惧蔓延  | 忍び寄る恐怖    |
+| KindredR        | Lamb's Respite      | 羊灵生息  | 神羊喘息  | 神羊喘息  | 羊の執行猶予    |
+
+
+### Kled
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive | Skaarl, the Cowardly Lizard | 怯战蜥蜴斯嘎尔 | 膽小的小嘎 | 胆小的小嘎 | 弱虫トカゲ「スカール」   |
+| KledQ   | Bear Trap on a Rope         | 飞索捕熊器   | 飛射夾夾  | 飞射夹夹  | トラバサミロープ      |
+| KledW   | Violent Tendencies          | 暴烈秉性    | 生性暴戾  | 生性暴戾  | 狂暴の宴          |
+| KledE   | Jousting                    | 比武      | 比武角逐  | 比武角逐  | ジャウスト         |
+| KledR   | Chaaaaaaaarge!!!            | 冲啊——！！  | 衝啊！！！ | 冲啊！！！ | チャァァァァァァァジ！！！ |
+
+
+### KogMaw
+  
+| id                 | en_US               | zh_CN      | zh_TW      | zh_MY      | ja_JP          |
+|:-------------------|:--------------------|:-----------|:-----------|:-----------|:---------------|
+| passive                | Icathian Surprise  | 来自艾卡西亚的惊喜 | 來自伊卡西亞的驚喜 | 来自伊卡西亚的惊喜 | イカシアの自爆 |
+| KogMawQ                | Caustic Spittle    | 腐蚀唾液      | 腐蝕唾液      | 腐蚀唾液      | 腐食粘液    |
+| KogMawBioArcaneBarrage | Bio-Arcane Barrage | 生化弹幕      | 生化彈幕      | 生化弹幕      | 有機性魔力砲  |
+| KogMawVoidOoze         | Void Ooze          | 虚空淤泥      | 虛空淤泥      | 虚空淤泥      | ヴォイド分泌液 |
+| KogMawLivingArtillery  | Living Artillery   | 活体大炮      | 生化巨炮      | 生化巨炮      | 生体空撃砲   |
+
