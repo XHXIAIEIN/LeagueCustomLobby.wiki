@@ -84,7 +84,7 @@ https://127.0.0.1:2999/liveclientdata/playerscores?summonerName={summonerName}
 
 
 踩坑提示：  
-目前，这份 playerscores 的数据并非实时刷新，而是每 10 秒更新一次。  
+目前，补兵数 creepScore 的数据并非实时刷新，而是每 10 秒更新一次。  
 https://github.com/RiotGames/developer-relations/issues/416
 
 ---
