@@ -83,11 +83,15 @@ https://127.0.0.1:2999/liveclientdata/playerscores?summonerName={summonerName}
 | wardScore     |  视野得分       |
 
 
+踩坑提示：  
+目前，这份 playerscores 的数据并非实时刷新，而是每 10 秒更新一次。
+https://github.com/RiotGames/developer-relations/issues/416
+
 ---
 
 ## 游戏事件
 
-有关游戏中的事件，例如游戏开始、派出小兵、玩家补兵、击杀、野怪生成.... 详细列表可以[开发者文档](https://static.developer.riotgames.com/docs/lol/liveclientdata_events.json)中查看。  
+有关游戏中的事件，例如游戏开始、派出小兵、英雄击杀、野怪生成.... 详细列表可以[开发者文档](https://static.developer.riotgames.com/docs/lol/liveclientdata_events.json)中查看。  
 
 请求参数中的 `eventID` 是事件发生的顺序，而不是类型。指定 `eventID` 可以读取该事件后面的事件。
 
