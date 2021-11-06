@@ -11,6 +11,9 @@ await connection.request('GET', '/lol-match-history/v1/products/lol/{puuid}/matc
 
 ## 最近10场对局的金币经济
 ```
+summoner = await connection.request('GET', '/lol-summoner/v1/current-summoner')
+summoner = await summoner.json()
+
 history = await connection.request('GET', f"/lol-match-history/v1/products/lol/{summoner['puuid']}/matches")
 history = await history.json()
 
