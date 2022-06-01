@@ -6,7 +6,7 @@
 
 补充：为什么查不了战绩了？  
 1. Riot官方更新了一部分端口，现在 `lol-match-history` 需要 http2 才可以访问，现有的连接器是不支持的。
-2. 现在 LCU API 这边查战绩的端口似乎已经关闭了，只能在[Riot API]((https://developer.riotgames.com/apis#match-v5/GET_getMatchIdsByPUUID))去获取，需先申请开发者密钥，仅限部分国际服。鹅国服这边，掌盟应该不会开放这个接口的吧？
+2. 现在 LCU API 这边查战绩的端口似乎已经关闭了，只能在[Riot API](https://developer.riotgames.com/apis#match-v5/GET_getMatchIdsByPUUID)去获取，需先申请开发者密钥，仅限部分国际服。鹅国服这边，掌盟应该不会开放这个接口的吧？
 3. 如果哪天又可以用了，当我没说。
 
 
