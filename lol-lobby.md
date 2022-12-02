@@ -26,7 +26,7 @@ await connection.request('POST', '/lol-lobby/v1/lobby/custom/switch-teams')
 邀请 `summonerId` 玩家。
 ```
 data = [
-  {"toSummonerId" : SummonerId}
+  {"toSummonerId" : str(SummonerId)}
 ]
 await connection.request('POST', '​/lol-lobby/v2/lobby/invitations', data=data)
 ```
