@@ -3,6 +3,12 @@
 获取最近匹配的对局记录。
 
 
+## 获取近期游戏的玩家
+主要用于查询对方的 `puuid`
+```
+await connection.request('GET', '/lol-match-history/v1/recently-played-summoners')
+```
+
 ## 获取某召唤师最近对局
 ```
 await connection.request('GET', '/lol-match-history/v1/products/lol/{puuid}/matches')
@@ -61,11 +67,5 @@ for x in range(10):
     goldEarned.append(history['games']['games'][x]['participants'][0]['stats']['goldEarned'])
 
 print(goldEarned)
-```
-
-## 获取近期游戏的玩家
-
-```
-await connection.request('GET', '/lol-match-history/v1/recently-played-summoners')
 ```
 
