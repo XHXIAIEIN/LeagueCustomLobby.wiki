@@ -10,10 +10,48 @@
 3. 如果哪天又可以用了，当我没说。
 
 
-## 最近对局记录
-
+## 获取某召唤师最近对局
 ```
 await connection.request('GET', '/lol-match-history/v1/products/lol/{puuid}/matches')
+```
+
+## 最近对局记录
+
+这里先指定最近的3场
+```
+/lol-match-history/v1/products/lol/current-summoner/matches?begIndex=0&endIndex=2`
+```
+
+拿到返回的JSON数据，进到这个路径里
+```
+history['games']['games']
+```
+
+这里就是英雄对局内的数据
+```
+participants[0]
+```
+
+对局时间 
+```
+['gameCreationDate']
+```
+
+英雄ID：根据ID再获取英雄名称 `/lol-champ-select/v1/grid-champions/{championId}` 然后获取 `name` 
+```
+['participants'][0]['championId']
+```
+
+胜负 "Win" or "Fail"
+```
+['participants'][0]['stats']['win']
+```
+
+KDA
+```
+['participants'][0]['stats']['kills']
+['participants'][0]['stats']['deaths']
+['participants'][0]['stats']['assists']
 ```
 
 ## 最近10场对局的金币经济
